@@ -1,0 +1,22 @@
+.chat-drawer-root{position:fixed;inset:0;z-index:9999;font-family:Inter,ui-sans-serif,system-ui,sans-serif}
+.chat-drawer-backdrop{position:absolute;inset:0;background:rgba(17,19,24,.45);border:0;padding:0;cursor:pointer;width:100%;height:100%}
+.chat-drawer-panel{position:absolute;top:0;right:0;bottom:0;width:min(450px,100vw);background:#ffffff;border-left:1px solid #e5e7eb;display:flex;flex-direction:column;min-height:0;overflow:hidden}
+.chat-drawer-header{padding:18px 20px;background:#ffffff;border-bottom:1px solid #e5e7eb;color:#111318;display:flex;gap:14px;align-items:center;justify-content:space-between}
+.chat-drawer-header>div{display:grid;gap:4px;min-width:0}
+.chat-drawer-kicker{font-size:11px;letter-spacing:.1em;color:#cf293d;font-weight:600;text-transform:uppercase}
+.chat-drawer-header strong{font-size:16px;font-weight:600;color:#111318}
+.chat-drawer-header small{font-size:12px;color:#60616a}
+.chat-drawer-close{width:36px;height:36px;flex:none;border:1px solid #e5e7eb;border-radius:10px;background:#f3f3f5;color:#111318;font-size:20px;cursor:pointer;display:grid;place-items:center;transition:background-color 150ms ease,color 150ms ease}
+.chat-drawer-close:hover{background:#fcebec;color:#cf293d;border-color:#f5cfd3}
+.chat-drawer-content{padding:12px;display:flex;flex:1;min-height:0;overflow:hidden;background:#f3f3f5}
+.chat-drawer-content .order-chat-window{display:flex;flex-direction:column;flex:1;min-height:0;margin:0;border-radius:12px}
+.chat-drawer-content .order-chat-head{padding:12px 16px}
+.chat-drawer-content .order-chat-head p,.chat-drawer-content .order-chat-eyebrow,.chat-drawer-content .order-chat-head h2{display:none}
+.chat-drawer-content .order-chat-roomtabs{max-height:112px;overflow:auto}
+.chat-drawer-content .order-chat-messages{height:auto;min-height:120px;flex:1;overflow:auto;align-items:stretch;background:#f8f8fa;padding:16px}
+.chat-drawer-content .order-chat-message{width:fit-content;max-width:86%;align-self:flex-start;border-radius:14px 14px 14px 4px;background:#ffffff}
+.chat-drawer-content .order-chat-message.mine{align-self:flex-end;background:#fcebec;border-color:#f5cfd3;border-radius:14px 14px 4px 14px}
+.chat-drawer-content .order-chat-compose{flex:none;background:#ffffff;padding:12px}
+.chat-drawer-content .order-chat-compose textarea{resize:none;min-width:0;max-height:120px}
+.chat-drawer-content .order-chat-footer{flex:none;padding:8px 12px}
+@media(max-width:520px){.chat-drawer-content{padding:0}.chat-drawer-panel{width:100vw}.chat-drawer-content .order-chat-window{border-radius:0}.chat-drawer-header{padding:14px}}

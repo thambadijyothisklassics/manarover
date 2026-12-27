@@ -1,0 +1,207 @@
+.dispatch-batch-tabs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin: 0 0 16px;
+  padding: 6px;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  background: #f3f3f5;
+}
+
+.dispatch-batch-tab {
+  display: flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 10px 14px;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  background: transparent;
+  color: #60616a;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 150ms ease;
+}
+
+.dispatch-batch-tab:hover {
+  border-color: #e5e7eb;
+  background: #ffffff;
+  color: #111318;
+}
+
+.dispatch-batch-tab.active {
+  border-color: #cf293d;
+  background: #cf293d;
+  color: #ffffff;
+}
+
+.dispatch-batch-tab-count {
+  min-width: 25px;
+  padding: 3px 7px;
+  border-radius: 999px;
+  background: rgba(17, 19, 24, 0.08);
+  font-size: 0.72rem;
+}
+
+.dispatch-batch-tab.active .dispatch-batch-tab-count {
+  background: rgba(255, 255, 255, 0.22);
+}
+
+.dispatch-batch-filter-panel {
+  margin-bottom: 20px;
+  padding: 18px;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  background: #ffffff;
+}
+
+.dispatch-batch-filter-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(140px, 1fr));
+  gap: 12px;
+  align-items: end;
+}
+
+.dispatch-batch-filter-field:first-child {
+  grid-column: span 2;
+}
+
+.dispatch-batch-filter-field {
+  display: grid;
+  gap: 7px;
+}
+
+.dispatch-batch-filter-field span {
+  color: #60616a;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.dispatch-batch-filter-field input,
+.dispatch-batch-filter-field select {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  outline: none;
+  background: #ffffff;
+  color: #111318;
+  font: inherit;
+  font-size: 0.86rem;
+}
+
+.dispatch-batch-filter-field input:focus,
+.dispatch-batch-filter-field select:focus {
+  border-color: #cf293d;
+  box-shadow: 0 0 0 3px rgba(207, 41, 61, 0.12);
+}
+
+.dispatch-batch-filter-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.dispatch-batch-filter-footer p {
+  margin: 0;
+  color: #60616a;
+  font-size: 0.83rem;
+}
+
+.dispatch-filter-clear {
+  border: 0;
+  background: transparent;
+  color: #cf293d;
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.dispatch-batch-schedule {
+  display: inline-flex;
+  width: fit-content;
+  align-items: center;
+  gap: 6px;
+  margin: 12px 0 0;
+  padding: 7px 10px;
+  border: 1px solid #e5e7eb;
+  border-radius: 999px;
+  background: #f3f3f5;
+  color: #111318;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.dispatch-batch-fulfillment-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin: 10px 0 13px;
+}
+
+.dispatch-batch-fulfillment-meta span {
+  padding: 5px 8px;
+  border-radius: 999px;
+  background: #f3f3f5;
+  color: #111318;
+  font-size: 0.68rem;
+  font-weight: 700;
+}
+
+.dispatch-batch-fulfillment-meta .selected-time {
+  border: 1px solid #bbf7d0;
+  background: #dcfce7;
+  color: #166534;
+}
+
+.dispatch-batch-fulfillment-meta .delivery-estimate {
+  border: 1px solid #fde68a;
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.dispatch-batch-no-results {
+  grid-column: 1 / -1;
+  text-align: center;
+}
+
+@media (max-width: 1100px) {
+  .dispatch-batch-filter-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .dispatch-batch-filter-field:first-child {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 700px) {
+  .dispatch-batch-tabs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .dispatch-batch-filter-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dispatch-batch-filter-field:first-child {
+    grid-column: auto;
+  }
+
+  .dispatch-batch-filter-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

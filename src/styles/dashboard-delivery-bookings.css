@@ -1,0 +1,247 @@
+.delivery-booking-navigation {
+  position: relative;
+  overflow: hidden;
+  margin-top: 20px;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  background: #ffffff;
+  padding: clamp(20px, 3vw, 28px);
+}
+
+.delivery-booking-navigation.has-new-bookings {
+  border-color: #f7c5cb;
+}
+
+.delivery-booking-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.delivery-booking-heading h2 {
+  margin: 6px 0 8px;
+  font-size: clamp(1.25rem, 2.2vw, 1.65rem);
+  font-weight: 600;
+  color: #111318;
+  letter-spacing: -0.02em;
+}
+
+.delivery-booking-heading p {
+  max-width: 760px;
+  margin: 0;
+  color: #60616a;
+  font-size: 0.90625rem;
+  line-height: 1.55;
+}
+
+.delivery-new-booking-alert {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex: 0 0 auto;
+  border-radius: 999px;
+  background: #cf293d;
+  padding: 8px 14px;
+  color: #ffffff;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.delivery-booking-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.delivery-booking-stat {
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background: #ffffff;
+  min-height: 124px;
+  padding: 20px;
+  display: grid;
+  align-content: center;
+}
+
+.delivery-booking-stat strong {
+  display: block;
+  color: #111318;
+  font-size: 1.875rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.delivery-booking-stat span {
+  display: block;
+  margin-top: 4px;
+  color: #60616a;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.delivery-recent-bookings {
+  display: grid;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.delivery-recent-booking {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1.35fr)
+    minmax(90px, 0.45fr)
+    minmax(105px, 0.5fr)
+    minmax(105px, 0.5fr)
+    auto
+    auto;
+  align-items: center;
+  gap: 14px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background: #ffffff;
+  padding: 14px;
+}
+
+.delivery-recent-booking.is-new {
+  border-color: #f7c5cb;
+  background: #fcebec;
+}
+
+.delivery-recent-booking h3 {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #111318;
+}
+
+.delivery-recent-booking small,
+.delivery-recent-booking span {
+  display: block;
+  margin-top: 4px;
+  color: #60616a;
+  font-size: 0.72rem;
+}
+
+.delivery-recent-booking strong {
+  display: block;
+  color: #111318;
+}
+
+.delivery-booking-status {
+  display: inline-flex;
+  width: fit-content;
+  border-radius: 999px;
+  background: #f3f3f5;
+  padding: 4px 10px;
+  color: #202127;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.delivery-booking-status.assigned {
+  background: #f3f3f5;
+  color: #202127;
+}
+
+.delivery-booking-status.accepted,
+.delivery-booking-status.collecting {
+  background: #fffaeb;
+  color: #b54708;
+}
+
+.delivery-booking-status.out_for_delivery {
+  background: #fcebec;
+  color: #cf293d;
+}
+
+.delivery-booking-status.completed {
+  background: #ecfdf3;
+  color: #067647;
+}
+
+.delivery-booking-status.cancelled,
+.delivery-booking-status.rejected,
+.delivery-booking-status.failed {
+  background: #fcebec;
+  color: #b92235;
+}
+
+.delivery-dashboard-booking-button {
+  position: relative;
+}
+
+.delivery-dashboard-booking-badge {
+  display: inline-grid;
+  place-items: center;
+  min-width: 22px;
+  height: 22px;
+  margin-left: 6px;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #cf293d;
+  border: 1px solid #f7c5cb;
+  padding: 0 6px;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.delivery-booking-empty {
+  margin-top: 18px;
+  border: 1px dashed #e5e7eb;
+  border-radius: 14px;
+  background: #f3f3f5;
+  padding: 20px;
+  text-align: center;
+}
+
+.delivery-booking-empty p {
+  margin: 6px 0 0;
+  color: #60616a;
+}
+
+.dashboard-button.small {
+  min-height: 34px;
+  padding: 6px 12px;
+  font-size: 0.8125rem;
+}
+
+@media (max-width: 1050px) {
+  .delivery-booking-stats {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .delivery-recent-booking {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .delivery-booking-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .delivery-booking-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .delivery-recent-booking {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .delivery-booking-stats,
+  .delivery-recent-booking {
+    grid-template-columns: 1fr;
+  }
+
+  .delivery-new-booking-alert {
+    width: 100%;
+    justify-content: center;
+  }
+}

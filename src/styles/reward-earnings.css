@@ -1,0 +1,15 @@
+.rewards-earnings{margin:8px 0 12px;min-width:0}
+.rewards-badges{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.reward-badge{display:inline-flex;align-items:center;gap:4px;flex-wrap:wrap;border-radius:8px;padding:5px 8px;font-size:12px;line-height:1.4;font-weight:600;white-space:normal}
+.reward-badge.bonus{background:#ecfdf3;color:#067647;border:1px solid #abefc6}
+.reward-badge.cp{background:#fcebec;color:#cf293d;border:1px solid #f5cfd3}
+.reward-badge.eligible{background:#fffaeb;color:#b54708;border:1px solid #fedf89}
+.reward-badge small{font-size:11px;font-weight:500}
+.reward-posting-note{font-size:12px;line-height:1.5;color:#60616a;margin:8px 0 0}
+.rewards-earnings.detailed{padding:12px;border:1px solid #e5e7eb;background:#f8f8fa;border-radius:12px}
+.checkout-rewards-summary{border:1px solid #e5e7eb;background:#f3f3f5;border-radius:12px;padding:16px;margin:16px 0}
+.checkout-rewards-summary h3{font-size:15px;font-weight:600;margin:0 0 8px;color:#111318}
+.checkout-rewards-summary .reward-line{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:13px;margin:8px 0;color:#111318}
+.checkout-rewards-summary .reward-line strong{color:#067647}
+.checkout-rewards-summary p{font-size:12px;line-height:1.45;color:#60616a;margin:8px 0 0}
+@media(max-width:600px){.reward-badge{font-size:11px;padding:4px 6px}.checkout-rewards-summary{padding:12px}}

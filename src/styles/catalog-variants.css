@@ -1,0 +1,2 @@
+/* Additional product/variant layout rules are scoped inside AdminItemFormPage. */
+.rv-variant-editor, .rv-variant-table { min-width: 0; }

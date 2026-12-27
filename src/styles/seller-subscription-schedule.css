@@ -1,0 +1,9 @@
+.subscription-delivery-card{display:grid;grid-template-columns:96px minmax(0,1fr) auto;align-items:start;gap:16px}
+.subscription-delivery-schedule-image{position:relative;width:96px;aspect-ratio:4/5;overflow:hidden;border-radius:12px;border:1px solid #e5e7eb;background:#f3f3f5}
+.subscription-delivery-schedule-image img{display:block;width:100%;height:100%;object-fit:cover}
+.subscription-delivery-schedule-placeholder{display:grid;width:100%;height:100%;place-items:center;font-size:2rem;color:#60616a}
+.subscription-delivery-schedule-badge{position:absolute;right:6px;bottom:6px;left:6px;padding:5px 6px;border-radius:7px;background:rgba(17,19,24,.84);color:#ffffff;font-size:.6rem;font-weight:800;line-height:1.2;text-align:center;text-transform:uppercase}
+.subscription-scheduled-content{margin:9px 0 3px;padding:10px 11px;border-left:3px solid #cf293d;border-radius:0 10px 10px 0;background:#f8f8fa}
+.subscription-scheduled-content span{display:block;margin-bottom:2px;color:#cf293d;font-size:.66rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.subscription-scheduled-content strong{display:block;color:#111318;font-size:.84rem}.subscription-scheduled-content p{margin:3px 0 0;color:#60616a;font-size:.75rem;line-height:1.4}
+@media(max-width:760px){.subscription-delivery-card{grid-template-columns:76px minmax(0,1fr)}.subscription-delivery-schedule-image{width:76px}.subscription-delivery-side{grid-column:1/-1}.subscription-delivery-schedule-badge{font-size:.52rem}}

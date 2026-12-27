@@ -1,0 +1,257 @@
+.delivery-locations-new,
+.delivery-locations-new * {
+  box-sizing: border-box;
+}
+
+.delivery-locations-new {
+  width: 100%;
+  padding: clamp(40px, 5vw, 68px) 0;
+  background: #ffffff;
+  overflow: hidden;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+.delivery-locations-new-container {
+  width: 100%;
+  max-width: none;
+  margin: 0 auto;
+}
+
+.delivery-locations-header {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto 42px;
+  text-align: center;
+}
+
+.delivery-locations-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 14px;
+  padding: 7px 14px;
+  border: 1px solid #e5e7eb;
+  border-radius: 999px;
+  background: #f3f3f5;
+  color: #cf293d;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.delivery-locations-label svg {
+  width: 14px;
+  height: 14px;
+}
+
+.delivery-locations-title {
+  margin: 0 0 14px;
+  color: #111318;
+  font-size: clamp(30px, 4vw, 46px);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+}
+
+.delivery-locations-description {
+  max-width: 680px;
+  margin: 0 auto;
+  color: #60616a;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.delivery-wide-highlight {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 24px;
+  padding: 24px 28px;
+  border: 1px solid #e5e7eb;
+  border-radius: 18px;
+  background: #f3f3f5;
+}
+
+.delivery-highlight-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-width: 0;
+}
+
+.delivery-highlight-icon {
+  width: 50px;
+  height: 50px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  color: #cf293d;
+}
+
+.delivery-highlight-icon svg {
+  width: 22px;
+  height: 22px;
+}
+
+.delivery-highlight-content h3 {
+  margin: 0 0 4px;
+  color: #111318;
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.delivery-highlight-content p {
+  margin: 0;
+  color: #60616a;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.delivery-highlight-badge {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex-shrink: 0;
+  color: #cf293d;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.delivery-highlight-badge svg {
+  width: 16px;
+  height: 16px;
+}
+
+.delivery-areas {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-top: 1px solid #e5e7eb;
+  border-left: 1px solid #e5e7eb;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.delivery-area {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-height: 68px;
+  padding: 16px 20px;
+  border-right: 1px solid #e5e7eb;
+  border-bottom: 1px solid #e5e7eb;
+  color: #202127;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.delivery-area:hover {
+  background: rgba(207, 41, 61, 0.05);
+  color: #cf293d;
+}
+
+.delivery-area-icon {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: rgba(207, 41, 61, 0.08);
+  color: #cf293d;
+}
+
+.delivery-area-icon svg {
+  width: 14px;
+  height: 14px;
+}
+
+.delivery-area-name {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.delivery-bottom {
+  margin-top: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: #60616a;
+  font-size: 13px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.delivery-bottom svg {
+  width: 16px;
+  height: 16px;
+  color: #cf293d;
+}
+
+@media (max-width: 1200px) {
+  .delivery-areas {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  .delivery-wide-highlight {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 22px;
+  }
+
+  .delivery-areas {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .delivery-locations-new {
+    padding: 36px 0;
+  }
+
+  .delivery-locations-header {
+    margin: 0 0 30px;
+    text-align: left;
+  }
+
+  .delivery-locations-title {
+    font-size: clamp(28px, 8vw, 38px);
+  }
+
+  .delivery-locations-description {
+    margin: 0;
+    font-size: 15px;
+  }
+
+  .delivery-highlight-left {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .delivery-bottom {
+    justify-content: flex-start;
+    text-align: left;
+  }
+}
+
+@media (max-width: 480px) {
+  .delivery-areas {
+    grid-template-columns: 1fr;
+  }
+}

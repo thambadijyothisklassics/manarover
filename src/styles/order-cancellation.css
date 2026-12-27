@@ -1,0 +1,107 @@
+.oc-panel,.oc-queue{border:1px solid #e5e7eb;border-radius:14px;padding:16px;margin:12px 0;background:#ffffff;color:#111318;min-width:0;box-sizing:border-box;font:inherit}
+.oc-head,.oc-badges,.oc-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.oc-head h2{margin:0 auto 0 0;font-size:16px;font-weight:600;color:#111318}
+.oc-badge{display:inline-flex;align-items:center;max-width:100%;border-radius:999px;padding:4px 10px;font-size:12px;font-weight:600;border:1px solid transparent;line-height:1.4}
+.oc-red{color:#cf293d;background:#fcebec;border-color:#f5cfd3}
+.oc-green{color:#067647;background:#ecfdf3;border-color:#abefc6}
+.oc-amber{color:#b54708;background:#fffaeb;border-color:#fedf89}
+.oc-blue{color:#111318;background:#f3f3f5;border-color:#e5e7eb}
+.oc-body{display:grid;gap:10px;padding-top:12px;font-size:14px}
+.oc-body p{margin:0;line-height:1.5;overflow-wrap:anywhere;color:#60616a}
+.oc-panel label,.oc-queue label{display:grid;gap:6px;font-size:13px;font-weight:500;color:#111318}
+.oc-panel input:not([type=checkbox]),.oc-panel select,.oc-panel textarea,.oc-queue select{min-width:0;width:100%;box-sizing:border-box;border:1px solid #e5e7eb;border-radius:10px;padding:9px 12px;min-height:40px;background:#ffffff;color:#111318;font:inherit;font-size:14px}
+.oc-panel input:not([type=checkbox]):focus,.oc-panel select:focus,.oc-panel textarea:focus,.oc-queue select:focus{outline:2px solid rgba(207,41,61,0.18);border-color:#cf293d}
+.oc-panel textarea{resize:vertical}
+.oc-button{display:inline-flex;justify-content:center;align-items:center;min-height:38px;border:1px solid #e5e7eb;border-radius:10px;padding:8px 14px;background:#ffffff;color:#111318;font:inherit;font-size:13px;font-weight:600;cursor:pointer;text-align:center;transition:background-color 150ms ease,border-color 150ms ease}
+.oc-button:hover:not(:disabled){background:#f8f8fa;border-color:#d1d5db}
+.oc-button:disabled{opacity:.5;cursor:not-allowed}
+.oc-button:focus-visible{outline:2px solid #cf293d;outline-offset:2px}
+.oc-link{background:transparent;border-color:transparent;color:#cf293d}
+.oc-link:hover:not(:disabled){background:#fcebec;border-color:transparent}
+.oc-danger{background:#cf293d;color:#ffffff;border-color:#cf293d}
+.oc-danger:hover:not(:disabled){background:#b92235;border-color:#b92235}
+.oc-success{background:#067647;color:#ffffff;border-color:#067647}
+.oc-error,.oc-damage{padding:12px;background:#fcebec;color:#cf293d;border:1px solid #f5c2c7;border-radius:10px}
+.oc-info,.oc-refund{padding:12px;background:#f3f3f5;border:1px solid #e5e7eb;border-radius:10px;color:#111318}
+.oc-admin-refund{display:grid;gap:10px}
+.oc-confirm,.oc-damage-row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.oc-damage-row input{max-width:80px}
+.oc-confirm input{width:auto;flex:none;accent-color:#cf293d}
+.oc-damage ul,.oc-body details ul{padding-left:20px;margin:5px 0}
+.oc-queue-row{border-top:1px solid #e5e7eb;margin-top:12px;padding-top:12px}
+.oc-queue-row h3{margin:0;font-size:15px;font-weight:600}
+.oc-queue>label{max-width:260px;margin-top:10px}
+.oc-panel .oc-button{white-space:normal}
+.oc-queue-row .oc-panel{margin:6px 0}
+.oc-card-cancelled{background:#fff8f8;border:1px solid #f5c2c7}
+.oc-card-delivered{border-color:#abefc6}
+.oc-evidence{padding:12px;border:1px solid #e5e7eb;border-radius:10px;background:#f3f3f5}
+.oc-evidence a{color:#cf293d;overflow-wrap:anywhere}
+.oc-evidence ul{padding-left:20px;margin:6px 0}
+.oc-evidence li{margin:4px 0}
+#allocation-cancellation{scroll-margin-top:90px}
+
+/* Portal page composition: the route shell owns the outer gutter and width. */
+.mr-admin-page .seller-returns-heading,
+.mr-admin-page .seller-returns-page {
+  width: 100%;
+  min-width: 0;
+  max-width: none;
+  margin: 0;
+}
+
+.mr-admin-page .seller-returns-page {
+  display: grid;
+  gap: 16px;
+}
+
+.mr-admin-page .seller-returns-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 18px;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  background: #ffffff;
+}
+
+.mr-admin-page .seller-returns-toolbar > div {
+  display: grid;
+  gap: 3px;
+  min-width: 0;
+}
+
+.mr-admin-page .seller-returns-toolbar strong {
+  color: #111318;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.mr-admin-page .seller-returns-toolbar span {
+  color: #60616a;
+  font-size: 13px;
+}
+
+.mr-admin-page .seller-returns-page > .oc-queue-row {
+  width: 100%;
+  margin: 0;
+  padding-top: 16px;
+}
+
+.mr-admin-page .seller-returns-page .oc-panel {
+  width: 100%;
+  max-width: none;
+}
+
+@media (max-width: 680px) {
+  .mr-admin-page .seller-returns-toolbar {
+    align-items: stretch;
+    flex-direction: column;
+    padding: 16px;
+  }
+
+  .mr-admin-page .seller-returns-toolbar .oc-button {
+    width: 100%;
+  }
+}

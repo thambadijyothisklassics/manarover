@@ -1,0 +1,12 @@
+.mana-address-picker{width:100%;min-width:0;padding:14px 0;border-top:1px solid #e5e7eb;display:grid;gap:8px;box-sizing:border-box}
+.mana-address-picker-label{display:grid;gap:6px;min-width:0;font-size:13px;font-weight:500;color:#111318}
+.mana-address-picker select{width:100%;min-height:42px;border:1px solid #e5e7eb;border-radius:10px;padding:9px 12px;background:#ffffff;color:#111318;font:inherit;font-size:14px;font-weight:400;box-sizing:border-box;overflow:hidden;text-overflow:ellipsis;transition:border-color 150ms ease,background-color 150ms ease}
+.mana-address-picker select:hover{background:#f8f8fa}
+.mana-address-picker select:focus-visible{outline:2px solid rgba(207,41,61,0.18);border-color:#cf293d;outline-offset:0}
+.mana-address-picker-current{margin:0;overflow-wrap:anywhere;font-size:13px;color:#60616a}
+.mana-address-picker-error{margin:0;color:#cf293d;font-size:13px}
+.mana-address-picker-links{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;font-weight:600}
+.mana-address-picker-links a{color:#cf293d;text-decoration:none}
+.mana-address-picker-links a:hover{color:#b92235;text-decoration:underline}
+.os-controls .mana-address-picker{flex:1 1 100%;border-top:0;padding:4px 0 8px}
+.os-detail .mana-address-picker{border-top:0}

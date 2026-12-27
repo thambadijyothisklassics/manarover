@@ -1,0 +1,240 @@
+.offering-card {
+          position: relative;
+          width: 100%;
+          min-width: 0;
+          display: grid;
+          grid-template-columns: minmax(210px, 40%) minmax(0, 1fr);
+          background: #ffffff;
+          border: 1px solid #e5e7eb;
+          border-radius: 18px;
+          overflow: hidden;
+          transition: transform 0.25s ease, border-color 0.25s ease;
+        }
+
+        .offering-card:hover {
+          transform: translateY(-3px);
+          border-color: #cf293d;
+        }
+
+        .offering-image-wrap {
+          position: relative;
+          min-height: 220px;
+          overflow: hidden;
+          background: #f3f3f5;
+        }
+
+        .offering-image-wrap::after {
+          content: "";
+          position: absolute;
+          inset: 0;
+          background: rgba(17, 19, 24, 0.03);
+          pointer-events: none;
+        }
+
+        .offering-image {
+          width: 100%;
+          height: 100%;
+          min-height: 220px;
+          display: block;
+          object-fit: cover;
+          transition: transform 0.45s ease;
+        }
+
+        .offering-card:hover .offering-image {
+          transform: scale(1.04);
+        }
+
+        .offering-status {
+          position: absolute;
+          top: 14px;
+          left: 14px;
+          z-index: 2;
+          display: inline-flex;
+          align-items: center;
+          gap: 7px;
+          padding: 6px 11px;
+          background: rgba(255, 255, 255, 0.96);
+          border: 1px solid #e5e7eb;
+          border-radius: 999px;
+          color: #cf293d;
+          font-family: Inter, ui-sans-serif, system-ui, -apple-system, sans-serif;
+          font-size: 10.5px;
+          font-weight: 800;
+          letter-spacing: 0.08em;
+          text-transform: uppercase;
+        }
+
+        .offering-status-dot {
+          width: 6px;
+          height: 6px;
+          border-radius: 50%;
+          background: #cf293d;
+          flex-shrink: 0;
+        }
+
+        .offering-content {
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          min-width: 0;
+          padding: 24px 26px;
+        }
+
+        .offering-card h3 {
+          margin: 0 0 10px;
+          color: #111318;
+          font-family: Inter, ui-sans-serif, system-ui, -apple-system, sans-serif;
+          font-size: clamp(20px, 2vw, 26px);
+          font-weight: 700;
+          line-height: 1.18;
+          letter-spacing: -0.02em;
+        }
+
+        .offering-card p {
+          max-width: 500px;
+          margin: 0;
+          color: #60616a;
+          font-family: Inter, ui-sans-serif, system-ui, -apple-system, sans-serif;
+          font-size: 14px;
+          line-height: 1.6;
+        }
+
+        .offering-bottom {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          gap: 14px;
+          margin-top: 20px;
+          padding-top: 14px;
+          border-top: 1px solid #e5e7eb;
+        }
+
+        .offering-bottom-text {
+          color: #60616a;
+          font-family: Inter, ui-sans-serif, system-ui, -apple-system, sans-serif;
+          font-size: 11px;
+          font-weight: 700;
+          letter-spacing: 0.08em;
+          text-transform: uppercase;
+        }
+
+        .offering-arrow {
+          width: 42px;
+          height: 42px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          flex-shrink: 0;
+          border: 1px solid #e5e7eb;
+          border-radius: 50%;
+          color: #cf293d;
+          font-family: Inter, ui-sans-serif, system-ui, -apple-system, sans-serif;
+          font-size: 18px;
+          transition:
+            background 0.3s ease,
+            color 0.3s ease,
+            transform 0.3s ease;
+        }
+
+        .offering-card:hover .offering-arrow {
+          background: #cf293d;
+          color: #ffffff;
+          transform: translateX(3px);
+        }
+
+        @media (max-width: 1100px) {
+          .offering-card {
+            grid-template-columns: 1fr;
+          }
+
+          .offering-image-wrap {
+            min-height: 280px;
+          }
+
+          .offering-image {
+            min-height: 280px;
+            max-height: 330px;
+          }
+
+          .offering-content {
+            padding: 32px;
+          }
+        }
+
+        @media (max-width: 768px) {
+          .offering-card {
+            border-radius: 22px;
+          }
+
+          .offering-image-wrap {
+            min-height: 250px;
+          }
+
+          .offering-image {
+            min-height: 250px;
+            max-height: 290px;
+          }
+
+          .offering-status {
+            top: 16px;
+            left: 16px;
+            padding: 7px 11px;
+            font-size: 10px;
+          }
+
+          .offering-content {
+            padding: 28px 24px;
+          }
+
+          .offering-number {
+            margin-bottom: 14px;
+          }
+
+          .offering-card h3 {
+            font-size: 31px;
+            margin-bottom: 12px;
+          }
+
+          .offering-card p {
+            font-size: 14px;
+            line-height: 1.7;
+          }
+
+          .offering-bottom {
+            margin-top: 24px;
+            padding-top: 18px;
+          }
+        }
+
+        @media (max-width: 480px) {
+          .offering-card {
+            border-radius: 19px;
+          }
+
+          .offering-image-wrap {
+            min-height: 220px;
+          }
+
+          .offering-image {
+            min-height: 220px;
+            max-height: 250px;
+          }
+
+          .offering-content {
+            padding: 24px 20px;
+          }
+
+          .offering-card h3 {
+            font-size: 28px;
+          }
+
+          .offering-card p {
+            font-size: 14px;
+          }
+
+          .offering-arrow {
+            width: 38px;
+            height: 38px;
+            font-size: 16px;
+          }
+        }

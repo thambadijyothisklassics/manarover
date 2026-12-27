@@ -1,0 +1,690 @@
+/* Shared Mana Rover informational & legal policy pages */
+.about-page,
+.privacy-page,
+.terms-page,
+.refund-page,
+.shopping-page {
+  width: 100%;
+  min-height: 80vh;
+  background: #ffffff;
+  color: #111318;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+.about-page *,
+.privacy-page *,
+.terms-page *,
+.refund-page *,
+.shopping-page * {
+  box-sizing: border-box;
+}
+
+.about-container,
+.privacy-container,
+.privacy-content-container,
+.terms-container,
+.terms-content-container,
+.refund-container,
+.refund-content-container,
+.shopping-container,
+.shopping-content-container {
+  width: 100%;
+  max-width: none;
+  margin: 0 auto;
+  padding-inline: var(--mr-page-gutter, 24px);
+}
+
+.about-hero,
+.privacy-hero,
+.terms-hero,
+.refund-hero,
+.shopping-hero {
+  background: #f3f3f5;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 56px 0 48px;
+}
+
+.about-hero-content,
+.privacy-hero-content,
+.terms-hero-content,
+.refund-hero-content,
+.shopping-hero-content {
+  max-width: 760px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.about-badge,
+.privacy-badge,
+.terms-badge,
+.refund-badge,
+.shopping-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+  padding: 6px 14px;
+  border: 1px solid #f5cfd3;
+  border-radius: 999px;
+  background: #fcebec;
+  color: #cf293d;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.about-badge svg,
+.privacy-badge svg,
+.terms-badge svg,
+.refund-badge svg,
+.shopping-badge svg {
+  width: 14px;
+  height: 14px;
+}
+
+.about-hero h1,
+.privacy-title,
+.terms-title,
+.refund-title,
+.shopping-title {
+  margin: 0;
+  color: #111318;
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  font-size: clamp(28px, 3.6vw, 36px);
+  font-weight: 600;
+  line-height: 1.18;
+  letter-spacing: -0.025em;
+}
+
+.about-hero h1 span,
+.privacy-title span,
+.terms-title span,
+.refund-title span,
+.shopping-title span {
+  color: #cf293d;
+}
+
+.about-hero-description,
+.privacy-hero-description,
+.terms-description,
+.refund-description,
+.shopping-description {
+  max-width: 680px;
+  margin: 16px auto 0;
+  color: #60616a;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+.about-story,
+.about-quality,
+.about-final,
+.privacy-content,
+.terms-content,
+.refund-content,
+.shopping-content {
+  padding: 48px 0;
+}
+
+.about-story-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  gap: 32px;
+  align-items: center;
+}
+
+.about-section-label,
+.privacy-section-label,
+.terms-section-heading > span,
+.refund-section-heading > span,
+.shopping-section-heading > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 10px;
+  color: #cf293d;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.about-section-label svg,
+.privacy-label svg,
+.terms-label svg,
+.refund-label svg,
+.shopping-label svg {
+  width: 14px;
+  height: 14px;
+}
+
+.about-story-content h2,
+.about-quality-header h2,
+.about-final h2,
+.privacy-section-heading h2,
+.privacy-feature-content h2,
+.terms-section-heading h2,
+.terms-feature-content h2,
+.refund-section-heading h2,
+.refund-feature-content h2,
+.shopping-section-heading h2,
+.shopping-feature-content h2 {
+  margin: 0 0 12px;
+  color: #111318;
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  font-size: clamp(22px, 2.5vw, 26px);
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+
+.about-story-content h2 span,
+.about-quality-header h2 span {
+  color: #cf293d;
+}
+
+.about-story-text {
+  display: grid;
+  gap: 12px;
+}
+
+.about-story-text p,
+.about-quality-header p,
+.about-final p,
+.privacy-section-heading p,
+.privacy-feature-content > p,
+.terms-section-heading p,
+.terms-feature-content > p,
+.refund-section-heading p,
+.refund-feature-description,
+.shopping-section-heading p,
+.shopping-feature-description {
+  margin: 0;
+  color: #60616a;
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+.about-story-highlight {
+  margin-top: 20px;
+  padding: 16px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background: #f3f3f5;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.about-story-highlight-icon {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  border-radius: 10px;
+  background: #cf293d;
+  color: #ffffff;
+  display: grid;
+  place-items: center;
+}
+
+.about-story-highlight strong {
+  display: block;
+  color: #111318;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.about-story-highlight span {
+  display: block;
+  margin-top: 2px;
+  color: #60616a;
+  font-size: 13px;
+}
+
+.about-story-visual {
+  display: grid;
+  gap: 12px;
+  justify-items: center;
+}
+
+.about-logo-wrapper {
+  width: 100%;
+  max-width: 280px;
+  aspect-ratio: 1;
+  border-radius: 16px;
+  background: #f3f3f5;
+  border: 1px solid #e5e7eb;
+  display: grid;
+  place-items: center;
+  padding: 32px;
+}
+
+.about-logo-wrapper img {
+  width: 100%;
+  max-width: 170px;
+  object-fit: contain;
+}
+
+.about-visual-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #cf293d;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.about-quality {
+  background: #f3f3f5;
+  border-top: 1px solid #e5e7eb;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.about-quality-header,
+.privacy-section-heading,
+.terms-section-heading,
+.refund-section-heading,
+.shopping-section-heading {
+  max-width: 680px;
+  margin: 0 auto 32px;
+  text-align: center;
+}
+
+.about-quality-grid,
+.privacy-grid,
+.terms-grid,
+.refund-grid,
+.shopping-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.about-quality-card,
+.privacy-card,
+.terms-card,
+.refund-card,
+.shopping-card,
+.privacy-share-card,
+.terms-share-card,
+.refund-share-card,
+.shopping-share-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 24px;
+}
+
+.about-quality-card {
+  padding: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  transition: border-color 0.22s ease, transform 0.22s ease;
+}
+
+.about-quality-card:hover {
+  border-color: #cf293d;
+  transform: translateY(-2px);
+}
+
+.about-quality-image {
+  position: relative;
+  height: 132px;
+  padding: 10px 14px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  background: #ffffff;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.about-quality-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.35s ease;
+}
+
+.about-quality-card:hover .about-quality-image img {
+  transform: scale(1.04);
+}
+
+.about-quality-content {
+  padding: 0 2px 2px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+
+.about-quality-content h3,
+.privacy-card h3,
+.terms-card h3,
+.refund-card h3,
+.shopping-card h3,
+.privacy-share-card h3,
+.terms-share-card h3,
+.refund-share-card h3,
+.shopping-share-card h3 {
+  margin: 0 0 6px;
+  color: #111318;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+
+.about-quality-content p,
+.privacy-card p,
+.terms-card p,
+.refund-card p,
+.shopping-card p,
+.privacy-share-card p,
+.terms-share-card p,
+.refund-share-card p,
+.shopping-share-card p {
+  margin: 0;
+  color: #60616a;
+  font-size: 13.5px;
+  line-height: 1.55;
+}
+
+.about-quality-promise {
+  margin-top: 20px;
+  padding: 13px 18px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  color: #111318;
+  font-size: 13.5px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.about-quality-promise svg {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+  color: #cf293d;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .about-quality-card,
+  .about-quality-image img {
+    transition: none;
+  }
+}
+
+.privacy-card-icon,
+.terms-card-icon,
+.refund-icon,
+.shopping-icon,
+.privacy-share-icon,
+.terms-share-icon {
+  width: 40px;
+  height: 40px;
+  margin-bottom: 14px;
+  border-radius: 10px;
+  background: #fcebec;
+  color: #cf293d;
+  display: inline-grid;
+  place-items: center;
+  padding: 8px;
+}
+
+.privacy-card ul,
+.privacy-share-card ul {
+  margin: 14px 0 0;
+  padding-left: 18px;
+  color: #111318;
+  font-size: 14px;
+  display: grid;
+  gap: 6px;
+}
+
+.privacy-feature-section,
+.terms-feature-section,
+.refund-feature-section,
+.shopping-feature-section {
+  margin-top: 32px;
+}
+
+.privacy-feature,
+.terms-feature,
+.refund-feature,
+.shopping-feature {
+  display: grid;
+  grid-template-columns: 1.35fr 0.65fr;
+  gap: 24px;
+  align-items: center;
+  background: #f3f3f5;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 28px;
+}
+
+.privacy-label,
+.terms-label,
+.refund-label,
+.shopping-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 10px;
+  color: #cf293d;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.privacy-points,
+.terms-points,
+.refund-points,
+.shopping-points {
+  margin-top: 20px;
+  display: grid;
+  gap: 14px;
+}
+
+.privacy-point,
+.terms-point,
+.refund-point,
+.shopping-point {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+}
+
+.privacy-point-icon,
+.terms-point-icon,
+.refund-point-icon,
+.shopping-point-icon {
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  border-radius: 9px;
+  background: #fcebec;
+  color: #cf293d;
+  display: grid;
+  place-items: center;
+}
+
+.privacy-point h4,
+.terms-point h4,
+.refund-point h4,
+.shopping-point h4 {
+  margin: 0 0 4px;
+  color: #111318;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.privacy-point p,
+.terms-point p,
+.refund-point p,
+.shopping-point p {
+  margin: 0;
+  color: #60616a;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.privacy-feature-image,
+.terms-feature-visual,
+.refund-feature-visual,
+.shopping-feature-visual {
+  display: grid;
+  place-items: center;
+}
+
+.privacy-feature-image-inner,
+.terms-feature-icon,
+.refund-visual-icon,
+.shopping-visual-icon {
+  width: 140px;
+  height: 140px;
+  border-radius: 20px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  color: #cf293d;
+  display: grid;
+  place-items: center;
+}
+
+.privacy-feature-image-inner svg,
+.terms-feature-icon svg,
+.refund-visual-icon svg,
+.shopping-visual-icon svg {
+  width: 56px;
+  height: 56px;
+}
+
+.privacy-share-section,
+.terms-share-section,
+.refund-share-section,
+.shopping-share-section {
+  margin-top: 24px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.about-final-content {
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.about-final-icon {
+  width: 48px;
+  height: 48px;
+  margin: 0 auto 14px;
+  border-radius: 12px;
+  background: #fcebec;
+  color: #cf293d;
+  display: grid;
+  place-items: center;
+}
+
+.about-final-line {
+  width: 56px;
+  height: 3px;
+  margin: 20px auto 0;
+  border-radius: 999px;
+  background: #cf293d;
+}
+
+.privacy-footer-note,
+.terms-footer-note,
+.refund-footer-note,
+.shopping-footer-note {
+  margin-top: 24px;
+  padding: 14px 20px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background: #f3f3f5;
+  color: #111318;
+  font-size: 14px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.privacy-footer-note svg,
+.terms-footer-note svg,
+.refund-footer-note svg,
+.shopping-footer-note svg {
+  width: 16px;
+  height: 16px;
+  color: #cf293d;
+}
+
+@media (max-width: 960px) {
+  .about-story-grid,
+  .about-quality-grid,
+  .privacy-grid,
+  .terms-grid,
+  .refund-grid,
+  .shopping-grid,
+  .privacy-feature,
+  .terms-feature,
+  .refund-feature,
+  .shopping-feature {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .about-hero,
+  .privacy-hero,
+  .terms-hero,
+  .refund-hero,
+  .shopping-hero {
+    padding: 36px 0 32px;
+  }
+
+  .privacy-share-section,
+  .terms-share-section,
+  .refund-share-section,
+  .shopping-share-section {
+    grid-template-columns: 1fr;
+  }
+
+  .privacy-feature,
+  .terms-feature,
+  .refund-feature,
+  .shopping-feature {
+    padding: 20px;
+  }
+
+  .about-container,
+  .privacy-container,
+  .privacy-content-container,
+  .terms-container,
+  .terms-content-container,
+  .refund-container,
+  .refund-content-container,
+  .shopping-container,
+  .shopping-content-container {
+    padding: 0 16px;
+  }
+}

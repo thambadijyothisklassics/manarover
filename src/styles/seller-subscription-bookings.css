@@ -1,0 +1,479 @@
+.subscription-bookings-page {
+  width: 100%;
+  padding: 40px 0 80px;
+  background: #f3f3f5;
+  color: #111318;
+  font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+.subscription-bookings-container {
+  width: 100%;
+  padding-left: clamp(18px, 4vw, 64px);
+  padding-right: clamp(18px, 4vw, 64px);
+}
+
+.subscription-bookings-heading,
+.subscription-bookings-toolbar,
+.subscription-delivery-card,
+.subscription-booking-panel {
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  background: #ffffff;
+}
+
+.subscription-bookings-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 23px;
+}
+
+.subscription-bookings-eyebrow {
+  display: block;
+  margin-bottom: 6px;
+  color: #cf293d;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.subscription-bookings-heading h1 {
+  margin: 0;
+  font-size: clamp(1.75rem, 3.6vw, 2.5rem);
+  letter-spacing: -0.03em;
+  color: #111318;
+}
+
+.subscription-bookings-heading p {
+  max-width: 690px;
+  margin: 8px 0 0;
+  color: #60616a;
+  line-height: 1.55;
+}
+
+.subscription-bookings-link,
+.subscription-bookings-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 9px 14px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  background: #ffffff;
+  color: #111318;
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.subscription-bookings-link:hover,
+.subscription-bookings-button:hover {
+  background: #f8f8fa;
+}
+
+.subscription-bookings-button.active,
+.subscription-bookings-link.primary {
+  border-color: #cf293d;
+  background: #cf293d;
+  color: #ffffff;
+}
+
+.subscription-bookings-button.active:hover,
+.subscription-bookings-link.primary:hover {
+  background: #b92235;
+  border-color: #b92235;
+}
+
+.subscription-bookings-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 16px;
+  margin: 16px 0;
+}
+
+.subscription-summary-card {
+  min-height: 124px;
+  padding: 20px;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  background: #ffffff;
+  display: grid;
+  align-content: center;
+}
+
+.subscription-summary-card span {
+  display: block;
+  color: #60616a;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.subscription-summary-card strong {
+  display: block;
+  margin-top: 5px;
+  color: #111318;
+  font-size: 1.875rem;
+}
+
+.subscription-bookings-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: 13px;
+  margin-bottom: 17px;
+  padding: 14px;
+}
+
+.subscription-bookings-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.subscription-date-filter {
+  display: grid;
+  gap: 4px;
+  color: #60616a;
+  font-size: 0.74rem;
+  font-weight: 700;
+}
+
+.subscription-date-filter input {
+  min-height: 40px;
+  padding: 8px 10px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  color: #111318;
+  background: #ffffff;
+  font: inherit;
+}
+
+.subscription-date-filter input:focus-visible {
+  outline: 2px solid #cf293d;
+  outline-offset: 1px;
+}
+
+.subscription-date-group {
+  margin-bottom: 19px;
+}
+
+.subscription-date-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0 0 9px;
+  color: #111318;
+}
+
+.subscription-date-heading h2 {
+  margin: 0;
+  font-size: 1.08rem;
+}
+
+.subscription-date-heading span {
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: #fcebec;
+  color: #cf293d;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.subscription-delivery-list {
+  display: grid;
+  gap: 11px;
+}
+
+.subscription-delivery-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 15px;
+  padding: 17px;
+}
+
+.subscription-delivery-card.today {
+  border-color: #cf293d;
+  background: #ffffff;
+}
+
+.subscription-delivery-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.subscription-delivery-title h3 {
+  margin: 0;
+  font-size: 1.05rem;
+  color: #111318;
+}
+
+.subscription-status {
+  padding: 4px 9px;
+  border-radius: 999px;
+  background: #f3f3f5;
+  color: #111318;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.subscription-delivery-meta {
+  margin: 7px 0;
+  color: #60616a;
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+
+.subscription-prep-block {
+  display: grid;
+  gap: 5px;
+  margin-top: 9px;
+  padding: 10px 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  background: #f8f8fa;
+  font-size: 0.78rem;
+}
+
+.subscription-prep-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  color: #60616a;
+}
+
+.subscription-prep-row strong {
+  text-align: right;
+  color: #111318;
+}
+
+.subscription-delivery-side {
+  display: grid;
+  align-content: start;
+  justify-items: end;
+  gap: 8px;
+  min-width: 125px;
+}
+
+.subscription-sequence {
+  color: #cf293d;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.subscription-bookings-notice,
+.subscription-bookings-empty,
+.subscription-bookings-loading {
+  padding: 18px;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  background: #ffffff;
+  color: #60616a;
+  text-align: center;
+}
+
+.subscription-bookings-notice.error {
+  margin: 14px 0;
+  border-color: #fecaca;
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.subscription-bookings-notice.success {
+  margin: 14px 0;
+  border-color: #bbf7d0;
+  background: #dcfce7;
+  color: #166534;
+}
+
+.subscription-booking-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 16px;
+}
+
+.subscription-booking-panel {
+  padding: 18px;
+}
+
+.subscription-booking-panel.full {
+  grid-column: 1 / -1;
+}
+
+.subscription-booking-panel h2 {
+  margin: 0 0 12px;
+  font-size: 1.05rem;
+  color: #111318;
+}
+
+.subscription-details {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+}
+
+.subscription-details div {
+  display: flex;
+  justify-content: space-between;
+  gap: 13px;
+  padding-bottom: 7px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.subscription-details dt {
+  color: #60616a;
+}
+
+.subscription-details dd {
+  margin: 0;
+  color: #111318;
+  font-weight: 700;
+  text-align: right;
+}
+
+.subscription-calendar-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.subscription-calendar-entry {
+  display: grid;
+  gap: 3px;
+  padding: 10px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  background: #ffffff;
+  font-size: 0.74rem;
+}
+
+.subscription-calendar-entry.today {
+  border-color: #cf293d;
+  background: #fcebec;
+}
+
+.subscription-status-action {
+  width: 100%;
+  min-height: 36px;
+  margin-top: 5px;
+  padding: 7px 9px;
+  border: 0;
+  border-radius: 8px;
+  color: #ffffff;
+  font: inherit;
+  font-size: 0.72rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.subscription-status-action.accepted {
+  background: #166534;
+}
+
+.subscription-status-action.preparing {
+  background: #b45309;
+}
+
+.subscription-status-action.completed {
+  background: #cf293d;
+}
+
+.subscription-status-action:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.subscription-status-complete {
+  margin-top: 5px;
+  color: #60616a;
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+@media (max-width: 850px) {
+  .subscription-bookings-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .subscription-booking-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .subscription-booking-panel.full {
+    grid-column: auto;
+  }
+}
+
+@media (max-width: 620px) {
+  .subscription-bookings-container {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .subscription-bookings-heading,
+  .subscription-bookings-toolbar,
+  .subscription-delivery-card {
+    grid-template-columns: 1fr;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .subscription-bookings-heading {
+    padding: 18px;
+  }
+
+  .subscription-bookings-heading h1 {
+    font-size: 1.6rem;
+  }
+
+  .subscription-bookings-link,
+  .subscription-bookings-button {
+    width: 100%;
+  }
+
+  .subscription-bookings-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .subscription-delivery-card {
+    padding: 14px;
+  }
+
+  .subscription-delivery-side {
+    justify-items: stretch;
+    min-width: 0;
+  }
+
+  .subscription-prep-row,
+  .subscription-details div {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .subscription-prep-row strong,
+  .subscription-details dd {
+    text-align: left;
+  }
+
+  .subscription-booking-panel {
+    padding: 16px;
+  }
+
+  .subscription-calendar-list {
+    grid-template-columns: 1fr;
+  }
+
+  .subscription-calendar-entry {
+    padding: 12px;
+  }
+}

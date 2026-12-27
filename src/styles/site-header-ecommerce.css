@@ -1,0 +1,624 @@
+/* Role-based operational header (seller, delivery, manager, complaints) — Mana Rover 60-30-10 system */
+.ec-site-header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  width: 100%;
+  background: #ffffff;
+  color: #111318;
+  border-bottom: 1px solid #e5e7eb;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  box-sizing: border-box;
+}
+
+.ec-site-header:not(.ec-site-header--storefront) > .ec-site-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+  min-height: 70px;
+  margin: 0 auto;
+  padding: 12px var(--mr-page-gutter);
+  box-sizing: border-box;
+}
+
+.ec-site-brand {
+  font-size: clamp(18px, 1.8vw, 22px);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #111318;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.ec-site-header:not(.ec-site-header--storefront) .ec-site-brand {
+  text-transform: none;
+}
+
+.ec-site-header:not(.ec-site-header--storefront) .ec-site-brand::first-letter {
+  text-transform: uppercase;
+}
+
+.ec-site-brand span {
+  display: block;
+  margin-top: 2px;
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #cf293d;
+  font-weight: 700;
+}
+
+.ec-site-nav {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-left: auto;
+}
+
+.ec-site-nav a,
+.ec-site-nav button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 6px 11px;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #202127;
+  text-decoration: none;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  transition: background-color 140ms ease, color 140ms ease;
+}
+
+.ec-site-nav a:hover,
+.ec-site-nav button:hover {
+  background: #f8f8fa;
+  color: #cf293d;
+  text-decoration: none;
+}
+
+.ec-site-header:not(.ec-site-header--storefront) .ec-site-nav a.active {
+  background: #fcebec;
+  color: #cf293d;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.ec-site-signup {
+  padding: 8px 14px;
+  background: #cf293d;
+  border-radius: 8px;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.ec-site-cart-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+.ec-site-cart-icon {
+  display: block;
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.ec-site-badge {
+  padding: 2px 7px;
+  background: #cf293d;
+  border-radius: 999px;
+  color: #ffffff;
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.ec-site-toggle {
+  display: none;
+  width: 38px;
+  height: 38px;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  color: #111318;
+  border: 1px solid #e5e7eb;
+  border-radius: 9px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+@media (max-width: 920px) {
+  .ec-site-header:not(.ec-site-header--storefront) .ec-site-toggle {
+    display: inline-flex;
+    margin-left: auto;
+  }
+
+  .ec-site-header:not(.ec-site-header--storefront) .ec-site-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: #ffffff;
+    border-top: 1px solid #e5e7eb;
+    border-bottom: 1px solid #e5e7eb;
+    padding: 14px 16px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 6px;
+  }
+
+  .ec-site-header:not(.ec-site-header--storefront) .ec-site-nav.is-open {
+    display: flex;
+    max-height: min(78vh, 660px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+
+  .ec-site-header:not(.ec-site-header--storefront) .ec-site-nav a.active {
+    border-left: 3px solid #cf293d;
+    padding-left: 12px;
+  }
+}
+
+/* ============================================================================
+   Mana Rover Customer Storefront Header — Approved Reference System
+   ============================================================================ */
+.ec-site-header--storefront {
+  background: rgba(255, 255, 255, 0.98);
+  color: #111318;
+  border-bottom: 1px solid #e5e7eb;
+  box-shadow: none;
+  backdrop-filter: blur(12px);
+}
+
+.ec-site-header--storefront > .ec-site-inner {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(12px, 1.8vw, 28px);
+  width: 100%;
+  max-width: none;
+  min-height: 78px;
+  margin: 0 auto;
+  padding: 0 var(--mr-page-gutter);
+  box-sizing: border-box;
+}
+
+.ec-storefront-left,
+.ec-storefront-right {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+}
+
+.ec-storefront-left {
+  gap: clamp(4px, 0.7vw, 12px);
+}
+
+.ec-storefront-right {
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.ec-header-contact-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 0 10px;
+  border-radius: 10px;
+  color: #111318;
+  font-size: 0.84rem;
+  font-weight: 700;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 160ms ease, background-color 160ms ease;
+}
+
+.ec-header-contact-link:hover,
+.ec-header-contact-link:focus-visible {
+  color: #cf293d;
+  background: #f8f8fa;
+}
+
+.ec-header-contact-link.active {
+  color: #cf293d;
+  background: #fcebec;
+}
+
+.ec-storefront-left > a {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  color: #202127;
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  font-size: clamp(0.78rem, 0.9vw, 0.875rem);
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: color 160ms ease, background-color 160ms ease;
+}
+
+.ec-storefront-left > a:hover,
+.ec-storefront-left > a:focus-visible {
+  color: #cf293d;
+  background: #f8f8fa;
+  text-decoration: none;
+}
+
+.ec-storefront-left > a.active {
+  color: #cf293d;
+  background: #fcebec;
+  font-weight: 700;
+}
+
+.ec-storefront-left > a:focus-visible,
+.ec-storefront-brand:focus-visible,
+.ec-header-icon-button:focus-visible,
+.ec-account-menu > summary:focus-visible,
+.ec-site-header--storefront .ec-site-toggle:focus-visible {
+  outline: 2px solid #cf293d;
+  outline-offset: 2px;
+}
+
+.ec-storefront-brand {
+  position: relative;
+  justify-self: center;
+  align-self: center;
+  color: #111318;
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  font-size: 1.42rem;
+  font-weight: 900;
+  letter-spacing: -0.04em;
+  line-height: 1;
+  text-align: center;
+  text-transform: uppercase;
+  padding-bottom: 6px;
+}
+
+.ec-storefront-brand::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 28px;
+  height: 3px;
+  transform: translateX(-50%);
+  border-radius: 999px;
+  background: #cf293d;
+}
+
+.ec-header-icon-button {
+  position: relative;
+  width: 44px;
+  height: 44px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background: #ffffff;
+  color: #111318;
+  display: inline-grid;
+  place-items: center;
+  flex-shrink: 0;
+  text-decoration: none;
+  transition: border-color 160ms ease, background-color 160ms ease, color 160ms ease, transform 160ms ease;
+}
+
+.ec-header-icon-button > svg {
+  width: 18px;
+  height: 18px;
+}
+
+.ec-header-icon-button:hover {
+  border-color: #d1d5db;
+  background: #f8f8fa;
+  color: #cf293d;
+  transform: translateY(-1px);
+}
+
+.ec-header-icon-button .ec-site-badge {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  min-width: 19px;
+  height: 19px;
+  padding: 0 5px;
+  display: grid;
+  place-items: center;
+  background: #cf293d;
+  color: #ffffff;
+  font-size: 0.68rem;
+  font-weight: 800;
+  border: 2px solid #ffffff;
+}
+
+.ec-account-menu {
+  position: relative;
+}
+
+.ec-account-menu > summary {
+  list-style: none;
+  min-height: 44px;
+  padding: 0 14px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background: #ffffff;
+  color: #111318;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  font-size: 0.875rem;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: border-color 160ms ease, background-color 160ms ease, color 160ms ease;
+}
+
+.ec-account-menu > summary::-webkit-details-marker {
+  display: none;
+}
+
+.ec-account-menu > summary > svg {
+  width: 17px;
+  height: 17px;
+  color: #cf293d;
+}
+
+.ec-account-menu > summary:hover,
+.ec-account-menu[open] > summary {
+  border-color: #d1d5db;
+  background: #f8f8fa;
+}
+
+.ec-account-menu .ec-account-chevron {
+  width: 15px;
+  height: 15px;
+  color: #60616a;
+  transition: transform 180ms ease;
+}
+
+.ec-account-menu[open] .ec-account-chevron {
+  transform: rotate(180deg);
+}
+
+.ec-account-menu__panel {
+  position: absolute;
+  z-index: 1700;
+  top: calc(100% + 10px);
+  right: 0;
+  width: 232px;
+  max-height: min(70vh, 560px);
+  overflow: auto;
+  padding: 8px;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  background: #ffffff;
+  display: grid;
+  gap: 3px;
+  animation: ecDropdownIn 160ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.ec-account-menu__panel a,
+.ec-account-menu__panel button {
+  width: 100%;
+  padding: 9px 11px;
+  border: 0;
+  border-radius: 9px;
+  background: transparent;
+  color: #111318;
+  font: 500 0.875rem/1.3 Inter, ui-sans-serif, system-ui, sans-serif;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 140ms ease, color 140ms ease;
+}
+
+.ec-account-menu__panel a:hover,
+.ec-account-menu__panel button:hover,
+.ec-account-menu__panel a:focus-visible,
+.ec-account-menu__panel button:focus-visible {
+  background: #f8f8fa;
+  color: #cf293d;
+}
+
+.ec-account-menu__panel a.active {
+  background: #fcebec;
+  color: #cf293d;
+  font-weight: 600;
+}
+
+.ec-account-menu__panel .ec-site-signup {
+  margin-top: 4px;
+  background: #cf293d;
+  color: #ffffff;
+  font-weight: 600;
+  text-align: center;
+}
+
+.ec-account-menu__panel .ec-site-signup:hover {
+  background: #b92235;
+  color: #ffffff;
+}
+
+.ec-site-mobile-actions {
+  display: none;
+}
+
+.ec-site-header--storefront .ec-site-mobile-nav {
+  display: none;
+}
+
+.ec-site-header--storefront .ec-site-toggle {
+  display: none;
+  width: 42px;
+  height: 42px;
+  border: 1px solid #e5e7eb;
+  border-radius: 11px;
+  background: #ffffff;
+  color: #111318;
+  place-items: center;
+  font-size: 18px;
+}
+
+@keyframes ecDropdownIn {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 1420px) {
+  .ec-site-header--storefront > .ec-site-inner {
+    padding: 0 20px;
+    gap: 12px;
+  }
+
+  .ec-storefront-left {
+    gap: 2px;
+  }
+
+  .ec-storefront-left > a {
+    font-size: 0.77rem;
+    padding: 4px 6px;
+  }
+
+  .ec-storefront-brand {
+    font-size: 1.18rem;
+  }
+
+  .ec-account-menu > summary {
+    padding: 0 10px;
+    font-size: 0.78rem;
+  }
+}
+
+@media (max-width: 1120px) {
+  .ec-site-header--storefront > .ec-site-inner {
+    grid-template-columns: 1fr auto;
+    min-height: 66px;
+    padding: 0 16px;
+  }
+
+  .ec-storefront-left,
+  .ec-storefront-right {
+    display: none;
+  }
+
+  .ec-storefront-brand {
+    justify-self: start;
+    font-size: 1.22rem;
+    text-align: left;
+  }
+
+  .ec-storefront-brand::after {
+    left: 0;
+    transform: none;
+  }
+
+  .ec-site-mobile-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    justify-self: end;
+  }
+
+  .ec-site-mobile-actions .ec-header-icon-button {
+    width: 42px;
+    height: 42px;
+  }
+
+  .ec-site-header--storefront .ec-site-toggle {
+    display: inline-grid;
+    margin: 0;
+  }
+
+  .ec-site-header--storefront .ec-site-mobile-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    max-height: min(78vh, 660px);
+    overflow-y: auto;
+    padding: 16px;
+    background: #ffffff;
+    color: #111318;
+    border-top: 1px solid #e5e7eb;
+    border-bottom: 1px solid #e5e7eb;
+    box-shadow: 0 16px 36px rgba(17, 19, 24, 0.12);
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .ec-site-header--storefront .ec-site-mobile-nav.is-open {
+    display: flex;
+  }
+
+  .ec-site-header--storefront .ec-site-mobile-nav a,
+  .ec-site-header--storefront .ec-site-mobile-nav button,
+  .ec-site-header--storefront .ec-site-mobile-nav summary {
+    color: #111318;
+    font-weight: 600;
+    padding: 9px 10px;
+    border-radius: 10px;
+    text-align: left;
+  }
+
+  .ec-site-header--storefront .ec-site-mobile-nav a.active {
+    color: #cf293d;
+    background: rgba(207, 41, 61, 0.08);
+    font-weight: 700;
+  }
+
+  .ec-site-header--storefront .ec-site-mobile-nav .ec-site-signup {
+    background: #cf293d;
+    color: #ffffff;
+    text-align: center;
+  }
+
+  .ec-site-header--storefront .ec-site-mobile-nav .shop-header-menus {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 6px;
+  }
+
+  .ec-site-header--storefront .ec-site-mobile-nav .shop-header-dropdown-panel {
+    position: relative;
+    top: 4px;
+    width: 100%;
+    box-shadow: none;
+    background: #f3f3f5;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ec-account-menu__panel,
+  .ec-header-icon-button,
+  .ec-account-menu .ec-account-chevron {
+    animation: none;
+    transition: none;
+  }
+}

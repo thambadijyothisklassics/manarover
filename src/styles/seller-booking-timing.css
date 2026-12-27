@@ -1,0 +1,18 @@
+.seller-delivery-priority{margin:0 0 18px;border:2px solid #cf293d;background:#ffffff}
+.seller-delivery-priority-header{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-bottom:13px}
+.seller-delivery-priority-header h2{margin:3px 0 0;color:#111318}
+.seller-delivery-priority-header p{margin:5px 0 0;color:#60616a;font-size:.84rem}
+.seller-delivery-priority-badge{padding:6px 10px;border-radius:999px;background:#cf293d;color:#ffffff;font-size:.69rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap}
+.seller-delivery-time-list{display:flex;flex-wrap:wrap;gap:10px}
+.seller-delivery-time-chip{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 14px;border:1px solid #e5e7eb;border-radius:10px;background:#f8f8fa;color:#111318;font-size:.9rem;font-weight:800}
+.seller-delivery-time-chip::before{content:'✓';display:grid;place-items:center;width:22px;height:22px;border-radius:999px;background:#166534;color:#ffffff;font-size:.75rem}
+.seller-delivery-window-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}
+.seller-delivery-window{display:grid;gap:5px;padding:13px 14px;border:1px solid #e5e7eb;border-radius:12px;background:#f8f8fa;color:#111318}
+.seller-delivery-window strong{font-size:.92rem}
+.seller-delivery-window span{color:#111318;font-size:.82rem;font-weight:700}
+.seller-delivery-window small{color:#60616a;font-size:.74rem;font-weight:600}
+.seller-item-delivery-times{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}
+.seller-item-delivery-times span{padding:4px 8px;border-radius:999px;background:#f3f3f5;color:#111318;font-size:.68rem;font-weight:700}
+.seller-item-estimate{display:block;margin-top:6px;color:#60616a;font-size:.72rem;font-weight:700;line-height:1.4}
+.seller-timing-warning{margin:12px 0 0;padding:10px 12px;border-left:4px solid #b45309;border-radius:8px;background:#fef3c7;color:#92400e;font-size:.78rem;font-weight:700}
+@media(max-width:620px){.seller-delivery-priority-header{display:grid}.seller-delivery-priority-badge{justify-self:start}}

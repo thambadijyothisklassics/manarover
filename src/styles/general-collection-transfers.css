@@ -1,0 +1,305 @@
+.gct-shell {
+  max-width: none;
+  margin: 0 auto;
+  padding: var(--mr-page-gutter);
+  color: #111318;
+  font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+.gct-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.gct-head h1 {
+  font-size: clamp(23px, 3vw, 32px);
+  color: #111318;
+  margin: 8px 0;
+}
+
+.gct-head p {
+  color: #60616a;
+  line-height: 1.5;
+  margin: 6px 0;
+}
+
+.gct-eyebrow {
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-weight: 800;
+  color: #cf293d;
+}
+
+.gct-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  gap: 10px;
+}
+
+.gct-controls label,
+.gct-field {
+  display: grid;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #111318;
+}
+
+.gct-shell input,
+.gct-shell select,
+.gct-shell textarea {
+  box-sizing: border-box;
+  background: #ffffff;
+  color: #111318;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 10px 12px;
+  max-width: 100%;
+  font: inherit;
+}
+
+.gct-shell input:focus-visible,
+.gct-shell select:focus-visible,
+.gct-shell textarea:focus-visible {
+  outline: 2px solid #cf293d;
+  outline-offset: 1px;
+}
+
+.gct-shell button,
+.gct-actions a,
+.gct-head a {
+  display: inline-block;
+  padding: 10px 14px;
+  border: 1px solid #cf293d;
+  border-radius: 10px;
+  background: #cf293d;
+  color: #ffffff;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  font: inherit;
+}
+
+.gct-shell button:hover:not(:disabled),
+.gct-actions a:hover,
+.gct-head a:hover {
+  background: #b92235;
+  border-color: #b92235;
+}
+
+.gct-head a {
+  margin: 0 0 12px;
+}
+
+.gct-shell button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.gct-list,
+.gct-grid {
+  display: grid;
+  gap: 15px;
+}
+
+.gct-grid {
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  margin-bottom: 16px;
+}
+
+.gct-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 18px;
+  background: #ffffff;
+  margin-bottom: 14px;
+}
+
+.gct-card h2 {
+  margin: 0 0 12px;
+  font-size: 18px;
+  color: #111318;
+}
+
+.gct-card p {
+  line-height: 1.5;
+  color: #60616a;
+}
+
+.gct-card-title {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+
+.gct-card-title p {
+  margin: 5px 0;
+  color: #60616a;
+}
+
+.gct-stage {
+  display: inline-block;
+  border-radius: 999px;
+  padding: 6px 11px;
+  font-weight: 700;
+  font-size: 12px;
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.gct-stage.received_at_partner,
+.gct-stage.ready_at_source {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.gct-stage.in_transit {
+  background: #f3f3f5;
+  color: #111318;
+}
+
+.gct-stage.partner_declined {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.gct-stage.collection_requested {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.gct-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.gct-error,
+.gct-warning {
+  padding: 12px;
+  border-radius: 10px;
+  background: #fee2e2;
+  border: 1px solid #fecaca;
+  color: #991b1b;
+  margin: 10px 0;
+  display: block;
+}
+
+.gct-success {
+  padding: 12px;
+  border-radius: 10px;
+  background: #dcfce7;
+  border: 1px solid #bbf7d0;
+  color: #166534;
+  margin: 10px 0;
+}
+
+.gct-field {
+  margin: 13px 0;
+}
+
+.gct-field input,
+.gct-field select,
+.gct-field textarea {
+  width: 100%;
+}
+
+.gct-hint,
+.gct-foot {
+  font-size: 13px;
+  color: #60616a;
+}
+
+.gct-foot a {
+  color: #cf293d;
+}
+
+.gct-history {
+  margin: 5px 0;
+  padding-left: 24px;
+}
+
+.gct-history li {
+  padding: 8px 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.gct-history span {
+  display: block;
+  font-size: 12px;
+  color: #60616a;
+  margin-top: 2px;
+}
+
+.gct-shell .gct-danger-button {
+  background: #991b1b;
+  border-color: #991b1b;
+}
+
+.gct-shell .gct-danger-button:hover:not(:disabled) {
+  background: #7f1d1d;
+  border-color: #7f1d1d;
+}
+
+.gct-empty {
+  border: 1px dashed #e5e7eb;
+  border-radius: 12px;
+  padding: 24px;
+  background: #f3f3f5;
+  color: #60616a;
+}
+
+.gct-receipt-checklist {
+  background: #f3f3f5;
+  border: 1px solid #e5e7eb;
+  padding: 12px;
+  border-radius: 10px;
+  display: grid;
+  gap: 8px;
+}
+
+.gct-check-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  color: #111318;
+}
+
+.gct-check-row input {
+  width: 18px;
+  height: 18px;
+  accent-color: #cf293d;
+}
+
+@media (max-width: 600px) {
+  .gct-shell {
+    padding: 12px;
+  }
+
+  .gct-card {
+    padding: 14px;
+  }
+
+  .gct-controls {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .gct-actions a,
+  .gct-actions button {
+    flex: 1;
+    text-align: center;
+  }
+}

@@ -1,0 +1,62 @@
+/* An always-available messenger in the existing authenticated header menu. */
+.ec-site-nav .active-delivery-chat-trigger {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 38px;
+  padding: 8px 11px;
+  border: 1px solid #7b9e50;
+  border-radius: 12px;
+  background: #e7f4d6;
+  color: #27431a;
+  font: inherit;
+  font-size: 0.83rem;
+  font-weight: 850;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.ec-site-nav .active-delivery-chat-trigger:hover,
+.ec-site-nav .active-delivery-chat-trigger:focus-visible {
+  background: #d5efc1;
+  outline-offset: 2px;
+}
+.active-delivery-chat-count {
+  display: inline-grid;
+  place-items: center;
+  height: 20px;
+  min-width: 20px;
+  padding: 0 5px;
+  border-radius: 999px;
+  background: #245326;
+  color: white;
+  font-size: 0.71rem;
+}
+.active-delivery-chat-room-picker {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 10px;
+  border-bottom: 1px solid #dae3d5;
+  max-height: 125px;
+  overflow-y: auto;
+}
+.active-delivery-chat-room-picker button {
+  display: grid;
+  gap: 2px;
+  border: 1px solid #d9e4d1;
+  background: white;
+  color: #26401b;
+  border-radius: 9px;
+  padding: 8px 10px;
+  font-size: 0.82rem;
+  text-align: left;
+  cursor: pointer;
+}
+.active-delivery-chat-room-picker button.selected {
+  border-color: #648a3d;
+  background: #e5f3d9;
+}
+.active-delivery-chat-room-picker small {font-size: 0.68rem; color: #6d7666}
+.active-delivery-chat-warning {padding: 8px 12px; margin: 0; color: #8a4b00; background: #fff6dd; font-size: 0.79rem}

@@ -1,0 +1,64 @@
+/* Seller catalogue deliberately uses the exact ca-* design tokens and table layout of AdminCatalogPage. */
+.seller-admin-catalogue .ca-page-container {max-width: none;}
+.seller-parity-switch {grid-template-columns:repeat(3,minmax(0,1fr));}
+.seller-parity-role-note {padding:12px 16px;margin:0 0 16px;border:1px solid #abefc6;border-radius:10px;color:#067647;background:#ecfdf3;}
+.seller-admin-catalogue .seller-parity-filters{display:grid;gap:18px;margin-bottom:16px;padding:20px;}
+.seller-admin-catalogue .seller-parity-filter-heading{display:flex;gap:20px;align-items:flex-start;justify-content:space-between;margin:0;}
+.seller-admin-catalogue .seller-parity-filter-heading>div{min-width:0;max-width:1100px;}
+.seller-admin-catalogue .seller-parity-filter-heading>.ca-button{flex:0 0 auto;align-self:flex-start;white-space:nowrap;}
+.seller-parity-filter-heading h2{margin:4px 0 6px;}
+.seller-parity-filter-heading p{margin:0;color:#60616a;}
+.seller-admin-catalogue .seller-parity-search{display:grid;gap:16px;margin-bottom:16px;padding:20px;}
+.seller-admin-catalogue .seller-parity-search-field{display:grid;gap:6px;min-width:0;max-width:760px;font-size:13px;font-weight:500;}
+.seller-admin-catalogue .seller-parity-search-field input{width:100%;min-width:0;min-height:46px;padding:10px 13px;border:1px solid #d0d5dd;border-radius:10px;background:#fff;font:inherit;}
+.seller-admin-catalogue .seller-parity-search-field input:focus{border-color:#e21f3d;box-shadow:0 0 0 3px rgba(226,31,61,.1);outline:0;}
+.seller-admin-catalogue .seller-parity-filter-grid{display:grid;grid-template-columns:repeat(4,minmax(160px,1fr));align-items:end;gap:12px;margin:0;max-width:100%;}
+.seller-parity-filter-grid label{display:grid;gap:6px;min-width:0;font-size:13px;font-weight:500;}
+.seller-parity-filter-grid input,.seller-parity-filter-grid select{min-width:0;width:100%;min-height:44px;padding:9px 12px;border:1px solid #e5e7eb;border-radius:9px;background:#fff;font:inherit;}
+.seller-parity-requests{display:grid;gap:0;margin-top:24px;}
+.seller-admin-catalogue .seller-parity-requests>.seller-parity-filter-heading{padding:20px;}
+.seller-admin-catalogue .seller-parity-requests>.seller-parity-filter-heading>div{max-width:none;}
+.seller-admin-catalogue .seller-parity-requests>.ca-table-wrap{border-top:1px solid #eaecf0;}
+.seller-admin-catalogue .seller-parity-stat-grid{grid-template-columns:repeat(5,minmax(0,1fr));align-items:stretch;gap:14px;margin-bottom:20px;}
+.seller-admin-catalogue .seller-parity-stat-grid article{box-sizing:border-box;width:100%;height:100%;min-height:108px;padding:18px;justify-items:start;}
+.seller-admin-catalogue .seller-parity-stat-grid strong{line-height:1;}
+.seller-admin-catalogue .seller-parity-stat-grid span{line-height:1.35;}
+.seller-parity-stat-grid strong{font-variant-numeric:tabular-nums;}
+.seller-admin-catalogue .ca-table-wrap{max-width:100%;overflow-x:auto;}
+.seller-admin-catalogue .ca-table{min-width:860px;}
+.seller-admin-catalogue .ca-status.warning{background:#fffaeb;color:#b54708;}
+.seller-admin-catalogue .ca-status.success{background:#ecfdf3;color:#027a48;}
+.seller-admin-catalogue .ca-status.danger{background:#fef3f2;color:#b42318;}
+.seller-admin-catalogue .ca-alert.success{padding:12px 16px;margin-bottom:16px;border:1px solid #abefc6;border-radius:10px;color:#027a48;background:#ecfdf3;}
+@media(max-width:1180px){.seller-admin-catalogue .seller-parity-filter-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.seller-admin-catalogue .seller-parity-stat-grid{grid-template-columns:repeat(3,minmax(0,1fr));}}
+@media(max-width:900px){.seller-parity-switch{grid-template-columns:1fr;}.seller-admin-catalogue .seller-parity-filter-grid,.seller-admin-catalogue .seller-parity-stat-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:680px){.seller-admin-catalogue .seller-parity-filter-heading{flex-direction:column;gap:14px}.seller-admin-catalogue .seller-parity-filter-grid,.seller-admin-catalogue .seller-parity-stat-grid{grid-template-columns:1fr}.seller-admin-catalogue .seller-parity-filters,.seller-admin-catalogue .seller-parity-search{padding:16px}.seller-admin-catalogue .seller-parity-requests>.seller-parity-filter-heading{padding:16px}}
+@media(max-width:580px){.seller-admin-catalogue .ca-heading{flex-wrap:wrap;}}
+.seller-parity-form{display:grid;gap:20px;max-width:none;}
+.seller-parity-form label:not(.ca-checkbox-card){display:grid;gap:8px;min-width:0;font-weight:700;font-size:.87rem;}
+.seller-parity-form input:not([type=checkbox]),.seller-parity-form select,.seller-parity-form textarea{
+  width:100%;min-width:0;min-height:44px;border:1px solid #d0d5dd;border-radius:10px;padding:10px 12px;font:inherit;background:#fff;color:#273449;
+}
+.seller-parity-form textarea{resize:vertical;}
+.seller-parity-form small{font-weight:400;color:#667085;}
+.seller-parity-product-section{display:grid;gap:16px;padding:20px;border:1px solid #e5e7eb;border-radius:14px;background:#fff;}
+.seller-parity-product-section h2{margin:0;font-size:16px;color:#111318;}
+.seller-parity-product-section p{margin:0;color:#60616a;}
+.seller-parity-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;}
+.seller-parity-three-col{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;}
+.seller-parity-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;}
+.seller-parity-media-list{display:flex;gap:10px;flex-wrap:wrap;align-items:center;}
+.seller-parity-media-list span,.seller-parity-media-list a{padding:8px;border:1px solid #ede2e4;border-radius:8px;overflow-wrap:anywhere;}
+.seller-parity-media-list img{width:90px;height:90px;object-fit:contain;border:1px solid #e4e7ec;border-radius:8px;}
+@media(max-width:720px){.seller-parity-fields,.seller-parity-three-col,.seller-parity-options{grid-template-columns:minmax(0,1fr)}.seller-parity-product-section{padding:14px;}}
+
+/* Unpublished previews are always visually distinct from approved catalogue rows. */
+.seller-admin-catalogue .seller-parity-pending-row {background:#fff9ef;}
+.seller-admin-catalogue .seller-parity-pending-row td {border-bottom-color:#efd9ae;vertical-align:middle;}
+.seller-admin-catalogue .seller-parity-pending-row small {display:block;margin-top:4px;color:#81591f;}
+.seller-admin-catalogue .seller-pending-delta {display:flex;align-items:flex-start;flex-wrap:wrap;gap:6px;margin-top:7px;}
+.seller-admin-catalogue .seller-pending-delta small {color:#8c5c12;font-size:.76rem;line-height:1.5;}
+.seller-admin-catalogue .seller-pending-categories {margin-top:24px;}
+.seller-admin-catalogue .seller-pending-categories>p {color:#667085;margin:8px 0 16px;}
+.seller-admin-catalogue .seller-parity-draft-category {border-color:#edd3a5;background:#fffdfa;}
+.seller-admin-catalogue tr[id^="pending-"] {scroll-margin-top:120px;}

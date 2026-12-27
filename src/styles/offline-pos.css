@@ -1,0 +1,283 @@
+/* Offline billing (seller POS, barcodes, past bills) and customer offline bills.
+   Uses the shared Mana Rover admin sizes: 38px buttons, 14px cards, uppercase table heads. */
+
+.pos-page {
+  display: grid;
+  gap: 16px;
+  color: #111318;
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+}
+
+.pos-page .os-heading {
+  margin: 0;
+}
+
+.pos-page .os-heading h1 {
+  margin: 0;
+  font-size: clamp(24px, 2.4vw, 30px);
+  font-weight: 600;
+  line-height: 1.18;
+  letter-spacing: -0.025em;
+}
+
+.pos-page .os-heading p {
+  margin: 5px 0 0;
+  color: #60616a;
+  font-size: 13.5px;
+}
+
+.pos-page .os-eyebrow {
+  margin: 0 0 4px;
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+}
+
+.pos-page .os-card {
+  display: grid;
+  align-content: start;
+  gap: 14px;
+  margin: 0;
+  padding: 20px;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  background: #ffffff;
+}
+
+.pos-page .os-card h2 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.pos-page .os-card h3 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.pos-page .os-btn {
+  min-height: 38px;
+  gap: 7px;
+  padding: 0 14px;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.pos-page .os-btn:hover:not(:disabled) {
+  transform: none;
+  box-shadow: none;
+  border-color: #cf293d;
+}
+
+.pos-page .os-actions,
+.pos-page .os-inline {
+  gap: 8px;
+}
+
+.pos-page .os-alert {
+  padding: 11px 14px;
+  border: 1px solid #f7c5cb;
+  border-radius: 10px;
+  background: #fcebec;
+  color: #cf293d;
+  font-size: 13.5px;
+}
+
+.pos-page .os-hint {
+  margin: 0;
+  color: #60616a;
+  font-size: 12.5px;
+}
+
+.pos-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.pos-page input:not([type="checkbox"]):not([type="file"]),
+.pos-page select {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  padding: 9px 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 9px;
+  background: #ffffff;
+  color: #111318;
+  font: inherit;
+  font-size: 13.5px;
+  box-sizing: border-box;
+}
+
+.pos-page input:focus,
+.pos-page select:focus {
+  border-color: #cf293d;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(207, 41, 61, 0.12);
+}
+
+.pos-page label:not(.os-btn) {
+  display: grid;
+  gap: 6px;
+  color: #202127;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.pos-page .os-inline label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.pos-page .os-inline input:not([type="checkbox"]) {
+  flex: 1 1 200px;
+  width: auto;
+}
+
+.pos-page label.os-btn input[type="file"] {
+  max-width: 190px;
+  padding: 4px;
+}
+
+.pos-table {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+.pos-table table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13.5px;
+}
+
+.pos-table th {
+  padding: 12px 16px;
+  border-bottom: 1px solid #e5e7eb;
+  background: #f3f3f5;
+  color: #60616a;
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.pos-table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #e5e7eb;
+  color: #111318;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.pos-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.pos-table tbody tr:hover {
+  background: #f8f8fa;
+}
+
+.pos-table small {
+  display: block;
+  margin-top: 2px;
+  color: #60616a;
+  font-size: 12px;
+}
+
+.pos-table input[type="number"] {
+  width: 80px;
+  min-height: 36px;
+}
+
+.pos-table td button {
+  margin-left: 6px;
+  padding: 4px 0;
+  border: 0;
+  background: transparent;
+  color: #cf293d;
+  font: 600 12.5px/1.2 inherit;
+  cursor: pointer;
+}
+
+.pos-products {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  max-height: 460px;
+  gap: 10px;
+  overflow: auto;
+}
+
+.pos-product {
+  display: grid;
+  gap: 6px;
+  padding: 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background: #ffffff;
+  color: #111318;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.pos-product:hover:not(:disabled) {
+  border-color: #cf293d;
+}
+
+.pos-product:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.pos-product strong {
+  font-size: 13.5px;
+  font-weight: 600;
+}
+
+.pos-product small {
+  color: #60616a;
+  font-size: 12px;
+}
+
+.pos-product span {
+  color: #cf293d;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.pos-barcode {
+  width: 150px;
+  height: 65px;
+  object-fit: contain;
+  background: #ffffff;
+}
+
+.pos-camera {
+  width: 100%;
+  max-height: 320px;
+  border-radius: 12px;
+  background: #111318;
+  object-fit: contain;
+}
+
+.pos-page button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+@media (max-width: 850px) {
+  .pos-grid {
+    grid-template-columns: 1fr;
+  }
+}

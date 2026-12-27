@@ -1,0 +1,68 @@
+/* Delivery dashboard live-offer workspace, scoped to the delivery role. */
+.react-dashboard-page .delivery-live-bookings {
+  margin: 18px 0 20px;
+  padding: clamp(16px, 2.4vw, 24px);
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  background: #ffffff;
+}
+
+.react-dashboard-page .delivery-live-bookings-intro {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+}
+
+.react-dashboard-page .delivery-live-bookings-intro h2 {
+  margin: 6px 0 6px;
+  font-size: clamp(1.25rem, 2vw, 1.5rem);
+  font-weight: 600;
+  color: #111318;
+}
+
+.react-dashboard-page .delivery-live-bookings-intro p {
+  max-width: 740px;
+  margin: 0;
+  color: #60616a;
+  line-height: 1.55;
+}
+
+.react-dashboard-page .delivery-live-bookings .instant-panel {
+  margin: 18px 0 0;
+  border-radius: 14px;
+  border-color: #e5e7eb;
+}
+
+.react-dashboard-page .delivery-live-booking-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-decoration: none;
+  white-space: nowrap;
+  min-height: 42px;
+}
+
+@media (max-width: 720px) {
+  .react-dashboard-page .delivery-live-bookings {
+    padding: 16px;
+  }
+
+  .react-dashboard-page .delivery-live-bookings-intro {
+    align-items: stretch;
+  }
+
+  .react-dashboard-page .delivery-live-booking-action {
+    white-space: normal;
+  }
+
+  .react-dashboard-page .delivery-live-bookings-intro > .delivery-live-booking-action {
+    width: 100%;
+  }
+
+  .react-dashboard-page .instant-panel {
+    padding: 14px;
+  }
+}

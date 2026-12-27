@@ -1,0 +1,10 @@
+.bn-fulfillment-card{margin:18px 0}
+.bn-fulfillment-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:12px;margin:0}
+.bn-fulfillment-grid div{padding:14px;border:1px solid #e5e7eb;border-radius:12px;background:#f8f8fa}
+.bn-fulfillment-grid dt{color:#60616a;font-size:.72rem;font-weight:700;text-transform:uppercase}
+.bn-fulfillment-grid dd{margin:5px 0 0;color:#111318;font-weight:800}
+.bn-item-fulfillment{display:flex;flex-wrap:wrap;gap:5px;margin-top:7px}
+.bn-item-fulfillment span{padding:4px 8px;border-radius:999px;background:#f3f3f5;color:#111318;font-size:.68rem;font-weight:700}
+.bn-item-fulfillment .bn-selected-time{background:#dcfce7;color:#166534;border:1px solid #bbf7d0}
+.bn-item-fulfillment .bn-delivery-estimate{background:#fef3c7;color:#92400e;border:1px solid #fde68a}
+@media(max-width:650px){.bn-fulfillment-grid{grid-template-columns:1fr}}

@@ -1,0 +1,10 @@
+.bn-fulfillment-filters{display:grid;grid-template-columns:repeat(3,minmax(150px,1fr)) auto;gap:12px;align-items:end;margin:18px 0;padding:16px;border:1px solid #e5e7eb;border-radius:14px;background:#ffffff}
+.bn-fulfillment-filters label{display:grid;gap:6px;color:#60616a;font-size:.75rem;font-weight:700}
+.bn-fulfillment-filters select{min-height:42px;padding:9px 11px;border:1px solid #e5e7eb;border-radius:10px;background:#ffffff;color:#111318;font:inherit}
+.bn-filter-count{grid-column:1/-1;margin:0;color:#60616a;font-size:.78rem}
+.bn-fulfillment-meta{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 16px}
+.bn-fulfillment-meta span{padding:5px 9px;border-radius:999px;background:#f3f3f5;color:#111318;font-size:.7rem;font-weight:700}
+.bn-fulfillment-meta .bn-selected-time{background:#dcfce7;color:#166534;border:1px solid #bbf7d0}
+.bn-fulfillment-meta .bn-delivery-estimate{background:#fef3c7;color:#92400e;border:1px solid #fde68a}
+@media(max-width:850px){.bn-fulfillment-filters{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.bn-fulfillment-filters{grid-template-columns:1fr}}

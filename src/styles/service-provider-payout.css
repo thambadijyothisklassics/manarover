@@ -1,0 +1,100 @@
+.svp-page {
+  display: grid;
+  width: 100%;
+  gap: 20px;
+  color: #111318;
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+}
+.svp-controls,
+.svp-controls form {
+  display: flex;
+  align-items: end;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.svp-controls label {
+  display: grid;
+  min-width: min(100%, 190px);
+  gap: 6px;
+  color: #111318;
+  font-size: 13px;
+  font-weight: 600;
+}
+.svp-controls input,
+.svp-controls select {
+  width: 100%;
+  max-width: 100%;
+  min-height: 42px;
+  padding: 9px 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  background: #fff;
+  color: #111318;
+  font: inherit;
+}
+.svp-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr));
+  gap: 14px;
+}
+.svp-stat {
+  display: grid;
+  min-width: 0;
+  min-height: 108px;
+  gap: 8px;
+  padding: 18px;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  background: #fff;
+}
+.svp-stat span,
+.svp-note,
+.svp-page small {
+  color: #60616a;
+  font-size: 13px;
+}
+.svp-stat strong {
+  color: #111318;
+  font-size: 28px;
+  line-height: 1;
+}
+.svp-scroll {
+  width: 100%;
+  margin-top: 4px;
+  overflow-x: auto;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+}
+.svp-scroll table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+.svp-scroll th,
+.svp-scroll td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: left;
+  vertical-align: top;
+}
+.svp-scroll th {
+  background: #f3f3f5;
+  color: #60616a;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .04em;
+  white-space: nowrap;
+  text-transform: uppercase;
+}
+.svp-scroll tr:last-child td { border-bottom: 0; }
+.svp-page small { display: block; margin-top: 4px; overflow-wrap: anywhere; }
+.svp-payout { padding: 14px 0; border-bottom: 1px solid #e5e7eb; overflow-wrap: anywhere; }
+.svp-payout p { margin: 8px 0; }
+.svp-status { margin-left: 8px; color: #60616a; font-size: 13px; text-transform: capitalize; }
+.svp-page details { margin: 10px 0; }
+
+@media (max-width: 680px) {
+  .svp-controls,
+  .svp-controls form { align-items: stretch; flex-direction: column; }
+  .svp-controls label { width: 100%; }
+}

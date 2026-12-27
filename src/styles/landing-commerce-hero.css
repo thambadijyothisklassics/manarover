@@ -1,0 +1,513 @@
+.commerce-hero,
+.commerce-hero * {
+  box-sizing: border-box;
+}
+
+.commerce-hero {
+  --hero-red: #cf293d;
+  --hero-red-hover: #b52133;
+  --hero-ink: #111318;
+  --hero-charcoal: #202127;
+  --hero-muted: #60616a;
+  --hero-border: #e5e7eb;
+  --hero-surface: #ffffff;
+  --hero-surface-soft: #f3f3f5;
+
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  min-height: min(740px, calc(100svh - 78px));
+  display: flex;
+  align-items: center;
+  background: var(--hero-surface);
+  color: var(--hero-ink);
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  overflow-x: clip;
+  border-bottom: 1px solid var(--hero-border);
+}
+
+.commerce-hero__wordmark {
+  position: absolute;
+  top: clamp(6px, 1vw, 16px);
+  left: 0;
+  right: 0;
+  width: 100%;
+  z-index: 0;
+  text-align: center;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: clamp(2.6rem, 11.2vw, 10.8rem);
+  font-weight: 800;
+  line-height: 0.9;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  user-select: none;
+  background: linear-gradient(
+    180deg,
+    rgba(175, 175, 182, 0.65) 0%,
+    rgba(175, 175, 182, 0.45) 30%,
+    rgba(175, 175, 182, 0.15) 70%,
+    rgba(175, 175, 182, 0) 100%
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  pointer-events: none;
+}
+
+.commerce-hero__shell {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: none;
+  margin: 0 auto;
+  padding: clamp(64px, 7.2vw, 108px) var(--mr-page-gutter) clamp(28px, 3.2vw, 44px);
+  display: grid;
+  grid-template-columns: minmax(310px, 0.88fr) minmax(0, 1.32fr);
+  align-items: center;
+  gap: clamp(22px, 3vw, 48px);
+}
+
+.commerce-hero__content {
+  position: relative;
+  z-index: 4;
+  min-width: 0;
+  max-width: 560px;
+}
+
+.commerce-hero__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 16px;
+  color: var(--hero-red);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.commerce-hero__eyebrow span {
+  width: 30px;
+  height: 2.5px;
+  border-radius: 999px;
+  background: currentColor;
+  flex-shrink: 0;
+}
+
+.commerce-hero h1 {
+  margin: 0;
+  color: var(--hero-ink);
+  font-size: clamp(2.05rem, 3.15vw, 3.3rem);
+  font-weight: 600;
+  line-height: 1.09;
+  letter-spacing: -0.03em;
+}
+
+.commerce-hero h1 span {
+  display: block;
+}
+
+.commerce-hero__description {
+  max-width: 470px;
+  margin: 18px 0 0;
+  color: var(--hero-muted);
+  font-size: clamp(0.95rem, 1.04vw, 1.05rem);
+  font-weight: 400;
+  line-height: 1.62;
+}
+
+.commerce-hero__actions {
+  margin-top: 26px;
+}
+
+.commerce-hero__button {
+  min-height: 54px;
+  border: 0;
+  border-radius: 999px;
+  padding: 7px 8px 7px 24px;
+  background: var(--hero-red);
+  color: #ffffff;
+  font-size: 0.94rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  box-shadow: 0 12px 26px rgba(207, 41, 61, 0.24);
+  transition: background-color 180ms ease, box-shadow 180ms ease;
+}
+
+.commerce-hero__button:hover {
+  background: var(--hero-red-hover);
+  box-shadow: 0 16px 32px rgba(207, 41, 61, 0.3);
+}
+
+.commerce-hero__button:focus-visible {
+  outline: 3px solid rgba(207, 41, 61, 0.32);
+  outline-offset: 3px;
+}
+
+.commerce-hero__button-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #ffffff;
+  color: var(--hero-red);
+  flex-shrink: 0;
+}
+
+.commerce-hero__button-icon svg {
+  width: 18px;
+  height: 18px;
+  stroke-width: 2.3;
+}
+
+/* Right Hero Visual: Cards + 4 Employee Stages + Dotted SVG Route */
+.commerce-hero__visual {
+  position: relative;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 10px 6px 8px;
+}
+
+.commerce-hero__cards {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 0 8px;
+}
+
+.commerce-hero__float-card {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  padding: 10px 14px;
+  border: 1px solid var(--hero-border);
+  border-radius: 14px;
+  background: var(--hero-surface);
+  box-shadow: 0 8px 22px rgba(17, 19, 24, 0.06);
+}
+
+.commerce-hero__float-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: rgba(207, 41, 61, 0.09);
+  color: var(--hero-red);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.commerce-hero__float-icon svg {
+  width: 17px;
+  height: 17px;
+}
+
+.commerce-hero__float-card small {
+  display: block;
+  color: var(--hero-muted);
+  font-size: 0.7rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.commerce-hero__float-card strong {
+  display: block;
+  color: var(--hero-ink);
+  font-size: 0.86rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.commerce-hero__stages {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: end;
+  gap: clamp(8px, 1vw, 14px);
+  padding: 4px 4px 4px;
+}
+
+.commerce-hero__route {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 3;
+  pointer-events: none;
+  overflow: visible;
+}
+
+.commerce-hero__route-track {
+  fill: none;
+  stroke: rgba(207, 41, 61, 0.28);
+  stroke-width: 2.25;
+  stroke-dasharray: 5 6;
+  stroke-linecap: round;
+}
+
+.commerce-hero__route-active {
+  fill: none;
+  stroke: var(--hero-red);
+  stroke-width: 2.75;
+  stroke-dasharray: 5 6;
+  stroke-linecap: round;
+}
+
+.commerce-hero__route-node {
+  fill: #ffffff;
+  stroke: var(--hero-red);
+  stroke-width: 2.5;
+  transition: r 200ms ease, stroke-width 200ms ease;
+}
+
+.commerce-hero__route-node.is-active {
+  fill: var(--hero-red);
+  stroke: #ffffff;
+  stroke-width: 2.5;
+}
+
+.commerce-hero__stage {
+  position: relative;
+  z-index: 2;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.commerce-hero__figure {
+  position: relative;
+  width: 100%;
+  height: clamp(190px, 23.5vw, 290px);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.commerce-hero__figure img {
+  width: auto;
+  height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+  object-position: bottom center;
+  filter: drop-shadow(0 12px 16px rgba(17, 19, 24, 0.08));
+  user-select: none;
+}
+
+.commerce-hero__anchor {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.commerce-hero__stage-pill {
+  position: relative;
+  z-index: 4;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  max-width: 100%;
+  padding: 6px 11px;
+  border: 1px solid var(--hero-border);
+  border-radius: 999px;
+  background: var(--hero-surface);
+  color: var(--hero-ink);
+  font-size: clamp(0.68rem, 0.8vw, 0.78rem);
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+  box-shadow: 0 4px 12px rgba(17, 19, 24, 0.05);
+  transition: border-color 220ms ease, box-shadow 220ms ease, color 220ms ease;
+}
+
+.commerce-hero__stage-pill.is-active {
+  border-color: rgba(207, 41, 61, 0.55);
+  color: var(--hero-red);
+  box-shadow: 0 6px 18px rgba(207, 41, 61, 0.14);
+}
+
+.commerce-hero__stage-pill-icon {
+  display: grid;
+  place-items: center;
+  color: var(--hero-red);
+  flex-shrink: 0;
+}
+
+.commerce-hero__stage-pill-icon svg {
+  width: 13px;
+  height: 13px;
+}
+
+/* Laptop / Compact Desktop (e.g. 1280x800, 1366x768) */
+@media (max-width: 1380px) {
+  .commerce-hero {
+    min-height: min(650px, calc(100svh - 78px));
+  }
+
+  .commerce-hero__shell {
+    padding-top: clamp(46px, 5.2vw, 76px);
+    grid-template-columns: minmax(290px, 0.82fr) minmax(0, 1.38fr);
+    gap: 20px;
+  }
+
+  .commerce-hero__figure {
+    height: clamp(175px, 21vw, 245px);
+  }
+
+  .commerce-hero__stage-pill {
+    padding: 5px 9px;
+    font-size: 0.7rem;
+  }
+}
+
+/* Tablet Landscape / Small Laptop (<= 1120px) */
+@media (max-width: 1120px) {
+  .commerce-hero {
+    min-height: auto;
+  }
+
+  .commerce-hero__shell {
+    grid-template-columns: minmax(0, 1fr);
+    padding-top: clamp(54px, 7vw, 82px);
+    gap: 28px;
+  }
+
+  .commerce-hero__content {
+    max-width: 640px;
+  }
+
+  .commerce-hero__figure {
+    height: clamp(185px, 26vw, 240px);
+  }
+}
+
+@media (min-width: 1121px) {
+  .commerce-hero h1 span {
+    white-space: nowrap;
+  }
+}
+
+/* Tablet Portrait & Mobile (< 768px) */
+@media (max-width: 767px) {
+  .commerce-hero {
+    min-height: auto;
+  }
+
+  .commerce-hero__wordmark {
+    top: 10px;
+    font-size: clamp(2.15rem, 11.4vw, 4.4rem);
+  }
+
+  .commerce-hero__shell {
+    padding: clamp(50px, 12vw, 68px) 16px 28px;
+    gap: 22px;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .commerce-hero__eyebrow {
+    margin-bottom: 12px;
+    font-size: 0.7rem;
+    letter-spacing: 0.16em;
+  }
+
+  .commerce-hero h1 {
+    font-size: clamp(1.95rem, 8.6vw, 2.75rem);
+  }
+
+  .commerce-hero__description {
+    margin-top: 14px;
+    font-size: 0.94rem;
+  }
+
+  .commerce-hero__actions {
+    margin-top: 20px;
+  }
+
+  .commerce-hero__button {
+    min-height: 48px;
+    padding: 6px 7px 6px 20px;
+    font-size: 0.9rem;
+  }
+
+  .commerce-hero__button-icon {
+    width: 34px;
+    height: 34px;
+  }
+
+  .commerce-hero__visual {
+    padding: 12px 10px 12px;
+    border-radius: 18px;
+  }
+
+  .commerce-hero__cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    padding: 0;
+  }
+
+  .commerce-hero__float-card {
+    padding: 8px 10px;
+    gap: 8px;
+    border-radius: 12px;
+  }
+
+  .commerce-hero__float-icon {
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+  }
+
+  .commerce-hero__float-card strong {
+    font-size: 0.78rem;
+  }
+
+  .commerce-hero__stages {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 18px;
+    column-gap: 10px;
+  }
+
+  .commerce-hero__figure {
+    height: clamp(145px, 38vw, 195px);
+  }
+
+  .commerce-hero__stage-pill {
+    padding: 5px 8px;
+    font-size: 0.68rem;
+    white-space: normal;
+    text-align: center;
+  }
+}
+
+@media (max-width: 360px) {
+  .commerce-hero__cards {
+    grid-template-columns: 1fr;
+  }
+
+  .commerce-hero__figure {
+    height: 135px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .commerce-hero__button,
+  .commerce-hero__stage-pill,
+  .commerce-hero__route-node {
+    transition: none;
+  }
+}

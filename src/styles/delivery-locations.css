@@ -1,0 +1,195 @@
+.delivery-locations-section,
+.delivery-locations-section * {
+  box-sizing: border-box;
+}
+
+.delivery-locations-section {
+  --delivery-olive: #cf293d;
+  --delivery-olive-hover: #cf293d;
+  --delivery-olive-soft: #f3f3f5;
+  --delivery-ink: #111318;
+  width: 100%;
+  overflow: hidden;
+  padding: clamp(52px, 6vw, 80px) 0;
+  background: #ffffff;
+}
+
+.delivery-locations-container {
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+.delivery-locations-container h2 {
+  margin: 0 0 12px;
+  color: var(--delivery-ink);
+  font-size: clamp(34px, 4vw, 52px);
+  font-weight: 800;
+  line-height: 1.08;
+}
+
+.delivery-locations-container > p {
+  max-width: 660px;
+  margin: 0 auto clamp(30px, 4vw, 48px);
+  color: #60616a;
+  font-size: 18px;
+  line-height: 1.65;
+}
+
+.delivery-locations-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: clamp(14px, 1.6vw, 22px);
+}
+
+.delivery-location-card {
+  min-width: 0;
+  min-height: 62px;
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: 1px solid #e5e7eb;
+  border-radius: 18px;
+  background: #ffffff;
+  color: var(--delivery-ink);
+  box-shadow: inset 0 -2px 0 rgba(17, 19, 24, 0.1),
+                        0 8px 25px rgba(17, 19, 24, 0.07);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.25;
+  text-align: center;
+  transition: border-color 0.3s ease,
+                        box-shadow 0.3s ease,
+                        transform 0.3s ease;
+}
+
+.delivery-location-card svg {
+  flex: 0 0 auto;
+  color: var(--delivery-olive);
+  font-size: 18px;
+  filter: drop-shadow(0 2px 3px rgba(17, 19, 24, 0.16));
+}
+
+.delivery-location-card span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.delivery-locations-state {
+  grid-column: 1 / -1;
+  margin: 0;
+  padding: 20px;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  background: var(--delivery-olive-soft);
+  color: #565b49;
+  text-align: center;
+}
+
+.delivery-locations-state.error {
+  border-color: #f1b1ae;
+  background: #fff5f5;
+  color: #cf293d;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .delivery-location-card:hover {
+    border-color: var(--delivery-olive);
+    box-shadow: inset 0 -3px 0 var(--delivery-olive-hover),
+                            0 18px 35px rgba(17, 19, 24, 0.15);
+    transform: translateY(-6px);
+  }
+}
+
+@media (max-width: 1200px) {
+  .delivery-locations-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 992px) {
+  .delivery-locations-section {
+    padding: 58px 0;
+  }
+
+  .delivery-locations-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .delivery-locations-section {
+    padding: 44px 0;
+  }
+
+  .delivery-locations-container {
+    text-align: left;
+  }
+
+  .delivery-locations-container h2 {
+    font-size: clamp(30px, 8vw, 38px);
+  }
+
+  .delivery-locations-container > p {
+    max-width: 100%;
+    margin: 0 0 28px;
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  .delivery-locations-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .delivery-location-card {
+    min-height: 56px;
+    padding: 10px 13px;
+    justify-content: flex-start;
+    border-radius: 15px;
+    font-size: 15px;
+    text-align: left;
+  }
+}
+
+@media (max-width: 520px) {
+  .delivery-locations-section {
+    padding: 38px 0;
+  }
+
+  .delivery-locations-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 11px;
+  }
+
+  .delivery-location-card {
+    width: 100%;
+    min-height: 54px;
+    padding: 10px 16px;
+  }
+}
+
+@media (max-width: 380px) {
+  .delivery-locations-section {
+    padding: 32px 0;
+  }
+
+  .delivery-locations-container h2 {
+    font-size: 29px;
+  }
+
+  .delivery-locations-container > p {
+    margin-bottom: 24px;
+    font-size: 15px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .delivery-location-card {
+    transition: none;
+  }
+}
